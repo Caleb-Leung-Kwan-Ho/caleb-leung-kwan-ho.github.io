@@ -25,7 +25,7 @@ VALID_CSP = (
     "script-src 'self'; script-src-attr 'none'; "
     "style-src 'self' https://fonts.googleapis.com; style-src-attr 'none'; "
     "font-src 'self' https://fonts.gstatic.com; "
-    "img-src 'self' data: https://drive.google.com https://lh3.googleusercontent.com; "
+    "img-src 'self' data:; "
     "connect-src 'none'; frame-src 'none'; media-src 'none'; "
     "manifest-src 'none'; worker-src 'none'"
 )
@@ -90,7 +90,7 @@ def valid_html(body: str = "") -> str:
 </head>
 <body>
   {body}
-  <img src="https://drive.google.com/thumbnail?id=public-file" alt="Resume preview">
+  <img src="images/resume-pdf.svg" alt="">
   <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>

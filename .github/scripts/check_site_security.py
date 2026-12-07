@@ -34,12 +34,9 @@ JS_COMMENT_OR_STRING = re.compile(
     r"//[^\n]*|/\*[\s\S]*?\*/|'(?:\\[\s\S]|[^'\\])*'|\"(?:\\[\s\S]|[^\"\\])*\""
 )
 
-# Google Drive provides the resume image; Google Fonts provides only styles/fonts.
-# The image redirect host belongs in CSP, even though it is absent from HTML source.
-EXPECTED_HTML_SOURCE_ORIGINS = {"https://drive.google.com"}
-APPROVED_HTML_RESOURCE_ORIGINS = {
-    ("img", "src"): {"https://drive.google.com"},
-}
+# The resume PDF is user-initiated navigation. Google Fonts loads through CSS.
+EXPECTED_HTML_SOURCE_ORIGINS: set[str] = set()
+APPROVED_HTML_RESOURCE_ORIGINS: dict[tuple[str, str], set[str]] = {}
 EXPECTED_CSS_SOURCE_ORIGINS = {"https://fonts.googleapis.com"}
 
 # Exact directive values keep policy changes deliberate; ordering is immaterial.
@@ -53,12 +50,7 @@ EXPECTED_CSP = {
     "style-src": {"'self'", "https://fonts.googleapis.com"},
     "style-src-attr": {"'none'"},
     "font-src": {"'self'", "https://fonts.gstatic.com"},
-    "img-src": {
-        "'self'",
-        "data:",
-        "https://drive.google.com",
-        "https://lh3.googleusercontent.com",
-    },
+    "img-src": {"'self'", "data:"},
     "connect-src": {"'none'"},
     "frame-src": {"'none'"},
     "media-src": {"'none'"},

@@ -7,7 +7,7 @@
 		<!-- GitHub Pages serves this policy from markup; keep it before every controlled resource. -->
 		<meta
 			http-equiv="Content-Security-Policy"
-			content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'none'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://drive.google.com https://lh3.googleusercontent.com; connect-src 'none'; frame-src 'none'; media-src 'none'; manifest-src 'none'; worker-src 'none'"
+			content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'none'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; frame-src 'none'; media-src 'none'; manifest-src 'none'; worker-src 'none'"
 		/>
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content="Caleb Leung owns the distributed embedding stage, built a text-extraction service, and replaced a LangChain-based chunking implementation with a custom financial-document algorithm." />
@@ -220,11 +220,30 @@
 						</section>
 
 						<section id="resume" class="profile-section" aria-labelledby="resume-title" data-section-name="Resume">
-							<header class="section-heading"><img class="resume-pdf-icon" src="images/resume-pdf.svg" width="32" height="32" alt="" /><div><p class="eyebrow">Professional snapshot</p><h2 id="resume-title">Resume</h2></div></header>
+							<header class="section-heading"><h2 id="resume-title">Resume</h2></header>
 							<div class="resume-layout">
-								<div class="resume-actions"><p>Preview my resume below.</p><a class="xp-action-button" href="https://drive.google.com/file/d/1izw75qJofqoQvkoXxQGSsfDgSRhDXDW4/view?usp=sharing" target="_blank" rel="noopener noreferrer">Open Resume</a></div>
-								<!-- Load the document even while its folder view is hidden. -->
-								<a class="resume-document" href="https://drive.google.com/file/d/1izw75qJofqoQvkoXxQGSsfDgSRhDXDW4/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Open Caleb Leung's resume PDF in a new browser tab"><img src="https://drive.google.com/thumbnail?id=1izw75qJofqoQvkoXxQGSsfDgSRhDXDW4&amp;sz=w2000" alt="Preview of Caleb Leung's resume. Click to open the full PDF in a new browser tab." loading="eager" decoding="async" /></a>
+								<div class="resume-file">
+									<img class="resume-pdf-icon" src="images/resume-pdf.svg" width="42" height="42" alt="" />
+									<strong>Resume.pdf</strong>
+									<div class="resume-file-actions">
+										<a class="xp-action-button" href="https://drive.google.com/file/d/1izw75qJofqoQvkoXxQGSsfDgSRhDXDW4/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Open PDF (opens in a new tab)">Open PDF</a>
+										<a class="resume-download" href="https://drive.google.com/uc?export=download&amp;id=1izw75qJofqoQvkoXxQGSsfDgSRhDXDW4" target="_blank" rel="noopener noreferrer">Download PDF</a>
+									</div>
+								</div>
+								<div class="xp-detail-card resume-experience">
+									<header class="detail-card-heading">
+										<div><h3>IntellPro</h3><p>Software / AI Engineer</p></div>
+										<p><time datetime="2024-10">Oct 2024</time> – Present</p>
+									</header>
+									<div class="detail-card-body">
+										<ul>
+											<li>Replaced AWS Textract with in-house OCR, eliminating <strong>about $300K a year</strong> in third-party document processing costs.</li>
+											<li>Built a distributed embedding stage with worker orchestration, retries, and rate limiting, reaching <strong>about 95% API quota utilization</strong>.</li>
+											<li>Built a financial-document chunker that preserves paragraphs, tables, and section headers.</li>
+										</ul>
+										<a href="#work">Read the IntellPro case study <span aria-hidden="true">→</span></a>
+									</div>
+								</div>
 							</div>
 						</section>
 

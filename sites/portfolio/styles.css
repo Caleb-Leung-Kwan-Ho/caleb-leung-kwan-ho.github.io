@@ -443,39 +443,76 @@
 
 .resume-layout {
 	display: grid;
-	grid-template-columns: minmax(0, 1fr);
 	gap: 14px;
-	align-items: start;
+	max-width: 760px;
 }
 
-.resume-actions {
+.resume-file {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;
-	justify-content: space-between;
-	gap: 8px 16px;
+	gap: 8px 14px;
+	padding: 10px 14px;
+	border: 1px solid #8eb5f3;
+	border-radius: 4px;
+	background: #eef5ff;
 }
 
-.resume-actions p {
+.resume-file > strong {
+	flex: 1 1 auto;
+	font-size: 15px;
+}
+
+.resume-file-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 14px;
+}
+
+.resume-file-actions a {
+	min-height: 44px;
+}
+
+.resume-download {
+	display: inline-flex;
+	align-items: center;
+	padding: 0 4px;
+}
+
+.resume-download,
+.resume-experience .detail-card-body > a {
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.resume-experience .detail-card-heading {
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 6px 16px;
+}
+
+.resume-experience .detail-card-heading > p {
 	margin: 0;
 }
 
-.resume-document {
-	display: block;
-	width: 100%;
-	max-width: 680px;
-	padding: 7px;
-	border: 1px solid #7f9db9;
-	background: #ece9d8;
-	box-shadow: 2px 3px 8px rgba(20, 50, 92, 0.2);
+.resume-experience ul {
+	margin-bottom: 14px;
 }
 
-.resume-document img {
-	display: block;
-	width: 100%;
-	height: auto;
-	border: 1px solid #bbc3ce;
-	background: #fff;
+.resume-experience li + li {
+	margin-top: 7px;
+}
+
+@container site-window (max-width: 480px) {
+	.resume-file-actions {
+		flex-basis: 100%;
+	}
+
+	.resume-experience .detail-card-body {
+		padding: 14px 16px 16px;
+	}
 }
 
 .xp-action-button {

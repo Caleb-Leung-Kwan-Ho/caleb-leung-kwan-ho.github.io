@@ -66,4 +66,4 @@ Project Lab's pixel lettering uses local CC BY-SA 3.0 font recreations by lou fo
 
 Internet Explorer icons use a local SVG reconstruction of Microsoft's XP-era design. Microsoft retains ownership of the underlying logo and original artwork; this project is not affiliated with or endorsed by Microsoft. See the [artwork provenance](images/internet-explorer-6.source.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Attribution is not permission to reuse the artwork. The status bar's globe, `images/internet-zone.svg`, is original pixel artwork drawn for this site rather than a copy of Microsoft's zone icon.
 
-The only automatically loaded external origins are `fonts.googleapis.com`, `fonts.gstatic.com`, `drive.google.com`, and the resume-thumbnail redirect `lh3.googleusercontent.com`. Other external links load when clicked.
+The only automatically loaded external origins are `fonts.googleapis.com` and `fonts.gstatic.com`. The resume PDF and other external links load when clicked.
