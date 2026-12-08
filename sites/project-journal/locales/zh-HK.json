@@ -76,11 +76,15 @@
   "projects": {
     "anime-mcp": {
       "title": "Anime MCP",
-      "summary": "正在開發搜尋動畫角色的MCP伺服器，重點是改善檢索質素，以及結合詞彙檢索與嵌入模型的評分。",
-      "currentFocus": "找出檢索瓶頸，並選擇用於混合檢索評分融合實驗的嵌入模型。",
-      "nextStep": "選擇嵌入模型、進行混合檢索評分融合實驗，並將結果與已發表的研究比較。",
-      "currentBlocker": "尚未找出檢索瓶頸，需要先選擇模型並進行比較實驗，以查明原因。",
+      "summary": "搜尋動畫角色的MCP伺服器，重點是改善檢索質素。資料匯入的MVP已經完成，目前進度較慢，會不時作出小量進展。",
+      "currentFocus": "在專注C++及系統設計的同時，不時作出小量進展。",
+      "nextStep": "恢復開發後，選擇嵌入模型並進行混合檢索評分融合實驗。",
+      "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。",
       "milestones": {
+        "build-ingestion-mvp": {
+          "title": "建立資料匯入MVP並評估分塊方式",
+          "description": "將30,965筆角色資料預處理為40,494段可嵌入的文字，並比較1,000、1,500及2,000字元的分塊設定。以1,500字元為基準時，94.20%的角色簡介及99.25%的作品簡介能保持完整。"
+        },
         "evaluation-and-lexical-foundation": {
           "title": "建立評估環境與詞彙檢索基礎",
           "description": "建立評估環境和詞彙檢索基準，以比較不同的檢索方法。"
@@ -100,19 +104,18 @@
       },
       "updates": {
         "current-research-focus": {
-          "text": "目前首要工作是了解檢索瓶頸，並準備以混合檢索評分融合方式比較嵌入模型。模型選擇及實驗結果仍未確定。"
+          "text": "由於專注C++及系統設計，開發步伐已放慢，之後會不時作出小量進展。資料匯入MVP及分塊評估已經完成，下一步是比較嵌入模型及進行混合檢索評分融合實驗。"
         }
       },
       "linkLabels": {
-        "https://github.com/Caleb-Leung-Kwan-Ho/Caleb-Leung-Kwan-Ho": "公開研究筆記",
         "https://arxiv.org/abs/2210.11934": "參考論文：An Analysis of Fusion Functions for Hybrid Retrieval"
       }
     },
     "gba-website": {
       "title": "GBA風格個人網站",
       "summary": "一個接近完成、在瀏覽器運行的個人網站，採用Game Boy Advance風格，並提供A/B按鈕操作。",
-      "currentFocus": "完成餘下的房屋、修正角色生成位置，並改善現有遊戲體驗。",
-      "nextStep": "加入朋友的房屋、修正錯誤的生成位置，並調整現有遊戲體驗。",
+      "currentFocus": "已暫停。發佈前，我希望先完全理解程式碼。",
+      "nextStep": "透過研讀程式碼學習TypeScript，然後完成餘下的新增內容。",
       "currentBlocker": null,
       "milestones": {
         "finish-website-experience": {
@@ -128,9 +131,16 @@
         },
         "refine-current-gameplay": {
           "title": "改善現有遊戲體驗"
+        },
+        "understand-code-before-publishing": {
+          "title": "發佈前理解程式碼",
+          "description": "我計劃藉此學習TypeScript。"
         }
       },
       "updates": {
+        "paused-before-publishing": {
+          "text": "暫時停止開發。網站已接近完成，但發佈前我希望先完全理解程式碼，並計劃藉此學習TypeScript。"
+        },
         "website-final-additions": {
           "text": "網站已接近完成。餘下工作包括加入朋友的房屋、修正角色生成位置，以及改善現有遊戲體驗。相關的瀏覽器遊戲會以這些工作為基礎繼續開發。"
         }
@@ -140,9 +150,9 @@
     "browser-game": {
       "title": "瀏覽器遊戲",
       "summary": "由GBA風格網站延伸的遊戲，計劃擴展玩法、NPC行為、角色職業，以及支援本機存檔的離線遊玩功能。",
-      "currentFocus": "設計第一版NPC邏輯。目前的動作邏輯尚未以狀態機方式組織。",
+      "currentFocus": "已暫停。暫停前已開始設計第一版NPC邏輯。",
       "nextStep": "先獨立推進NPC邏輯的設計，再決定整體實作方向。",
-      "currentBlocker": null,
+      "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。",
       "milestones": {
         "design-npc-logic-v1": {
           "title": "設計NPC邏輯v1",
@@ -165,6 +175,9 @@
         }
       },
       "updates": {
+        "development-paused": {
+          "text": "為專注工作上的MCP開發，以及C++和系統設計，暫時停止開發。"
+        },
         "npc-design-underway": {
           "text": "NPC邏輯設計已開始。第一版採用的動作邏輯尚未構成狀態機。離線遊玩、角色職業、擴展玩法，以及存檔匯入／匯出仍屬計劃中的工作。"
         }
@@ -189,6 +202,31 @@
         }
       },
       "linkLabels": {}
+    },
+    "ddnet": {
+      "title": "DDNet：C++及系統編程",
+      "summary": "在以C++編寫的開源遊戲DDNet中進行C++及系統編程工作，將技能範疇擴展至AI及後端系統以外。",
+      "currentFocus": "在DDNet程式碼庫中進行C++及系統編程工作。",
+      "nextStep": "實作Issue #10704要求的編輯器控制台指令，並提交Pull Request。",
+      "currentBlocker": null,
+      "milestones": {
+        "implement-editor-console-command": {
+          "title": "實作Issue #10704的編輯器控制台指令",
+          "description": "為地圖編輯器的「unused」設定加入控制台指令。"
+        },
+        "open-pull-request": {
+          "title": "提交Pull Request以供審閱"
+        }
+      },
+      "updates": {
+        "working-on-assigned-issue": {
+          "text": "我已Fork DDNet，並正在處理一個指派給我的Issue，藉此將工作範疇擴展至C++及系統編程。"
+        }
+      },
+      "linkLabels": {
+        "https://github.com/ddnet/ddnet/issues/10704": "DDNet Issue #10704",
+        "https://github.com/Caleb-Leung-Kwan-Ho/ddnet": "我的DDNet Fork"
+      }
     }
   }
 }

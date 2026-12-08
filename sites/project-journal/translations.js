@@ -78,11 +78,15 @@ export const JOURNAL_LOCALES = {
     "projects": {
       "anime-mcp": {
         "title": "Anime MCP",
-        "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality and combining lexical and embedding scores.",
-        "currentFocus": "Identify retrieval bottlenecks and select embedding models for hybrid-fusion experiments.",
-        "nextStep": "Select the embedding models, run hybrid-fusion experiments, and compare the results with published findings.",
-        "currentBlocker": "The retrieval bottleneck has not yet been identified. Model selection and comparative experiments are needed to investigate it.",
+        "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality. The ingestion MVP is built, and progress is now slow and occasional.",
+        "currentFocus": "Making small, occasional progress while I focus on C++ and system design.",
+        "nextStep": "When I pick it back up: select embedding models and run hybrid-fusion experiments.",
+        "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
         "milestones": {
+          "build-ingestion-mvp": {
+            "title": "Build the ingestion MVP and evaluate chunking",
+            "description": "Preprocessed 30,965 character records into 40,494 embeddable passages and compared 1,000-, 1,500-, and 2,000-character chunks. The 1,500-character baseline kept 94.20% of character biographies and 99.25% of series synopses whole."
+          },
           "evaluation-and-lexical-foundation": {
             "title": "Develop the evaluation and lexical-retrieval foundation",
             "description": "Build the evaluation setup and lexical-retrieval baseline for comparing retrieval approaches."
@@ -102,19 +106,18 @@ export const JOURNAL_LOCALES = {
         },
         "updates": {
           "current-research-focus": {
-            "text": "The current priority is understanding retrieval bottlenecks and preparing an embedding-model comparison with hybrid fusion. Model selection and experimental results are pending."
+            "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and the embedding-model comparison and hybrid-fusion experiments come next."
           }
         },
         "linkLabels": {
-          "https://github.com/Caleb-Leung-Kwan-Ho/Caleb-Leung-Kwan-Ho": "Public research notes",
           "https://arxiv.org/abs/2210.11934": "Research reference: An Analysis of Fusion Functions for Hybrid Retrieval"
         }
       },
       "gba-website": {
         "title": "GBA-style personal website",
         "summary": "A nearly finished personal website with a Game Boy Advance-style experience and A/B controls, running in the browser.",
-        "currentFocus": "Finish the remaining houses, correct character spawning, and improve the existing gameplay.",
-        "nextStep": "Add friends' houses, fix incorrect spawn locations, and refine the current gameplay.",
+        "currentFocus": "Paused. Before I publish it, I want to fully understand the code.",
+        "nextStep": "Work through the code to learn TypeScript, then finish the remaining additions.",
         "currentBlocker": null,
         "milestones": {
           "finish-website-experience": {
@@ -130,9 +133,16 @@ export const JOURNAL_LOCALES = {
           },
           "refine-current-gameplay": {
             "title": "Improve the existing gameplay"
+          },
+          "understand-code-before-publishing": {
+            "title": "Understand the code before publishing",
+            "description": "I plan to use this step to learn TypeScript."
           }
         },
         "updates": {
+          "paused-before-publishing": {
+            "text": "Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript."
+          },
           "website-final-additions": {
             "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay. The related browser game builds on this work."
           }
@@ -142,9 +152,9 @@ export const JOURNAL_LOCALES = {
       "browser-game": {
         "title": "Browser game",
         "summary": "A game growing out of the GBA-style website, with plans for expanded gameplay, NPC behavior, character classes, and offline play with local saves.",
-        "currentFocus": "Design the first version of NPC logic. Its actions are not currently organized as a state machine.",
+        "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
         "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
-        "currentBlocker": null,
+        "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "Design NPC logic v1",
@@ -167,6 +177,9 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
+          "development-paused": {
+            "text": "Paused for now while I focus on MCP work at my job and on C++ and system design."
+          },
           "npc-design-underway": {
             "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, expanded gameplay, and save-file import/export remain planned work."
           }
@@ -191,6 +204,31 @@ export const JOURNAL_LOCALES = {
           }
         },
         "linkLabels": {}
+      },
+      "ddnet": {
+        "title": "DDNet: C++ and systems programming",
+        "summary": "Expanding my toolkit beyond AI and backend systems by working on C++ and systems programming in DDNet, an open-source game written in C++.",
+        "currentFocus": "Working on C++ and systems programming in the DDNet codebase.",
+        "nextStep": "Implement the editor console command requested in issue #10704 and open a pull request.",
+        "currentBlocker": null,
+        "milestones": {
+          "implement-editor-console-command": {
+            "title": "Implement the editor console command for issue #10704",
+            "description": "Add a console command for the map editor's \"unused\" setting."
+          },
+          "open-pull-request": {
+            "title": "Open a pull request for review"
+          }
+        },
+        "updates": {
+          "working-on-assigned-issue": {
+            "text": "I forked DDNet and am working on an issue assigned to me as I expand into C++ and systems programming."
+          }
+        },
+        "linkLabels": {
+          "https://github.com/ddnet/ddnet/issues/10704": "DDNet issue #10704",
+          "https://github.com/Caleb-Leung-Kwan-Ho/ddnet": "My DDNet fork"
+        }
       }
     }
   },
@@ -272,11 +310,15 @@ export const JOURNAL_LOCALES = {
     "projects": {
       "anime-mcp": {
         "title": "Anime MCP",
-        "summary": "アニメキャラクターを検索するMCPサーバーを開発中。検索品質の向上と、語彙検索・埋め込み検索のスコアを組み合わせる手法に取り組んでいます。",
-        "currentFocus": "検索のボトルネックを特定し、ハイブリッド検索のスコア融合実験に使う埋め込みモデルを選定する。",
-        "nextStep": "埋め込みモデルを選定してスコア融合実験を行い、既存研究の知見と結果を比較する。",
-        "currentBlocker": "検索のボトルネックはまだ特定できていません。原因を調べるため、モデルの選定と比較実験が必要です。",
+        "summary": "アニメキャラクターを検索するMCPサーバー。検索品質の向上に取り組んでいます。データ取り込みのMVPは完成しており、現在は少しずつ進めています。",
+        "currentFocus": "C++とシステム設計に重点を置きながら、時々少しずつ進める。",
+        "nextStep": "再開したら、埋め込みモデルを選定してスコア融合実験を行う。",
+        "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。",
         "milestones": {
+          "build-ingestion-mvp": {
+            "title": "データ取り込みMVPを構築し、チャンク分割を評価する",
+            "description": "30,965件のキャラクターデータを40,494件の埋め込み用パッセージに前処理し、1,000・1,500・2,000文字のチャンク分割を比較した。1,500文字のベースラインでは、キャラクター紹介の94.20%、作品あらすじの99.25%が分割されずに保たれた。"
+          },
           "evaluation-and-lexical-foundation": {
             "title": "評価環境と語彙検索の基盤を整える",
             "description": "検索手法を比較するための評価環境と、語彙検索のベースラインを構築する。"
@@ -296,19 +338,18 @@ export const JOURNAL_LOCALES = {
         },
         "updates": {
           "current-research-focus": {
-            "text": "現在の優先事項は、検索のボトルネックを理解し、ハイブリッド検索のスコア融合を用いた埋め込みモデルの比較を準備することです。モデルの選定と実験結果はまだ確定していません。"
+            "text": "C++とシステム設計に重点を置いているため、開発のペースを落としています。今後も時々少しずつ進めます。データ取り込みのMVPとチャンク分割の評価は完了しており、次は埋め込みモデルの比較とスコア融合実験です。"
           }
         },
         "linkLabels": {
-          "https://github.com/Caleb-Leung-Kwan-Ho/Caleb-Leung-Kwan-Ho": "公開リサーチノート",
           "https://arxiv.org/abs/2210.11934": "参考論文：An Analysis of Fusion Functions for Hybrid Retrieval"
         }
       },
       "gba-website": {
         "title": "GBA風の個人ウェブサイト",
         "summary": "ブラウザーで動作する、ゲームボーイアドバンス風の個人ウェブサイト。A/Bボタンで操作でき、完成間近です。",
-        "currentFocus": "残りの家を追加し、キャラクターの出現位置を修正して、現在のゲームプレイを改善する。",
-        "nextStep": "友人の家を追加し、誤った出現位置を修正して、現在のゲームプレイを調整する。",
+        "currentFocus": "一時停止中。公開する前に、コードを十分に理解したいと考えています。",
+        "nextStep": "コードを読み込んでTypeScriptを学び、その後で残りの追加作業を仕上げる。",
         "currentBlocker": null,
         "milestones": {
           "finish-website-experience": {
@@ -324,9 +365,16 @@ export const JOURNAL_LOCALES = {
           },
           "refine-current-gameplay": {
             "title": "現在のゲームプレイを改善する"
+          },
+          "understand-code-before-publishing": {
+            "title": "公開前にコードを理解する",
+            "description": "このステップをTypeScriptの学習に活用する予定です。"
           }
         },
         "updates": {
+          "paused-before-publishing": {
+            "text": "現在は一時停止しています。ウェブサイトは完成間近ですが、公開する前にコードを十分に理解したいと考えており、TypeScriptの学習にも活用する予定です。"
+          },
           "website-final-additions": {
             "text": "ウェブサイトは完成間近です。残りの作業は、友人の家の追加、出現位置の修正、現在のゲームプレイの改善です。関連するブラウザーゲームは、この取り組みを土台にしています。"
           }
@@ -336,9 +384,9 @@ export const JOURNAL_LOCALES = {
       "browser-game": {
         "title": "ブラウザーゲーム",
         "summary": "GBA風ウェブサイトを発展させたゲーム。ゲームプレイの拡張、NPCの行動、キャラクターのクラス、ローカルセーブ付きのオフラインプレイを計画しています。",
-        "currentFocus": "NPCロジックの最初のバージョンを設計する。現時点では、その行動はステートマシンとして構成されていません。",
+        "currentFocus": "一時停止中。NPCロジックの最初のバージョンの設計を始めたところでした。",
         "nextStep": "全体の実装方針を決める前に、NPCロジックの設計を単独で進める。",
-        "currentBlocker": null,
+        "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "NPCロジックv1を設計する",
@@ -361,6 +409,9 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
+          "development-paused": {
+            "text": "仕事でのMCP開発と、C++およびシステム設計に集中するため、現在は一時停止しています。"
+          },
           "npc-design-underway": {
             "text": "NPCロジックの設計を開始しました。最初のバージョンの行動は、まだステートマシンにはなっていません。オフラインプレイ、キャラクターのクラス、ゲームプレイの拡張、セーブファイルの入出力は今後の計画です。"
           }
@@ -385,6 +436,31 @@ export const JOURNAL_LOCALES = {
           }
         },
         "linkLabels": {}
+      },
+      "ddnet": {
+        "title": "DDNet：C++とシステムプログラミング",
+        "summary": "C++で書かれたオープンソースゲームDDNetで、C++とシステムプログラミングに取り組み、AIやバックエンド以外にも技術の幅を広げています。",
+        "currentFocus": "DDNetのコードベースでC++とシステムプログラミングに取り組む。",
+        "nextStep": "Issue #10704で求められているエディターのコンソールコマンドを実装し、プルリクエストを作成する。",
+        "currentBlocker": null,
+        "milestones": {
+          "implement-editor-console-command": {
+            "title": "Issue #10704のエディター用コンソールコマンドを実装する",
+            "description": "マップエディターの「unused」設定用のコンソールコマンドを追加する。"
+          },
+          "open-pull-request": {
+            "title": "レビュー用のプルリクエストを作成する"
+          }
+        },
+        "updates": {
+          "working-on-assigned-issue": {
+            "text": "DDNetをフォークし、C++とシステムプログラミングへ領域を広げるため、担当になったIssueに取り組んでいます。"
+          }
+        },
+        "linkLabels": {
+          "https://github.com/ddnet/ddnet/issues/10704": "DDNet Issue #10704",
+          "https://github.com/Caleb-Leung-Kwan-Ho/ddnet": "自分のDDNetフォーク"
+        }
       }
     }
   },
@@ -466,11 +542,15 @@ export const JOURNAL_LOCALES = {
     "projects": {
       "anime-mcp": {
         "title": "Anime MCP",
-        "summary": "正在開發搜尋動畫角色的MCP伺服器，重點是改善檢索質素，以及結合詞彙檢索與嵌入模型的評分。",
-        "currentFocus": "找出檢索瓶頸，並選擇用於混合檢索評分融合實驗的嵌入模型。",
-        "nextStep": "選擇嵌入模型、進行混合檢索評分融合實驗，並將結果與已發表的研究比較。",
-        "currentBlocker": "尚未找出檢索瓶頸，需要先選擇模型並進行比較實驗，以查明原因。",
+        "summary": "搜尋動畫角色的MCP伺服器，重點是改善檢索質素。資料匯入的MVP已經完成，目前進度較慢，會不時作出小量進展。",
+        "currentFocus": "在專注C++及系統設計的同時，不時作出小量進展。",
+        "nextStep": "恢復開發後，選擇嵌入模型並進行混合檢索評分融合實驗。",
+        "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。",
         "milestones": {
+          "build-ingestion-mvp": {
+            "title": "建立資料匯入MVP並評估分塊方式",
+            "description": "將30,965筆角色資料預處理為40,494段可嵌入的文字，並比較1,000、1,500及2,000字元的分塊設定。以1,500字元為基準時，94.20%的角色簡介及99.25%的作品簡介能保持完整。"
+          },
           "evaluation-and-lexical-foundation": {
             "title": "建立評估環境與詞彙檢索基礎",
             "description": "建立評估環境和詞彙檢索基準，以比較不同的檢索方法。"
@@ -490,19 +570,18 @@ export const JOURNAL_LOCALES = {
         },
         "updates": {
           "current-research-focus": {
-            "text": "目前首要工作是了解檢索瓶頸，並準備以混合檢索評分融合方式比較嵌入模型。模型選擇及實驗結果仍未確定。"
+            "text": "由於專注C++及系統設計，開發步伐已放慢，之後會不時作出小量進展。資料匯入MVP及分塊評估已經完成，下一步是比較嵌入模型及進行混合檢索評分融合實驗。"
           }
         },
         "linkLabels": {
-          "https://github.com/Caleb-Leung-Kwan-Ho/Caleb-Leung-Kwan-Ho": "公開研究筆記",
           "https://arxiv.org/abs/2210.11934": "參考論文：An Analysis of Fusion Functions for Hybrid Retrieval"
         }
       },
       "gba-website": {
         "title": "GBA風格個人網站",
         "summary": "一個接近完成、在瀏覽器運行的個人網站，採用Game Boy Advance風格，並提供A/B按鈕操作。",
-        "currentFocus": "完成餘下的房屋、修正角色生成位置，並改善現有遊戲體驗。",
-        "nextStep": "加入朋友的房屋、修正錯誤的生成位置，並調整現有遊戲體驗。",
+        "currentFocus": "已暫停。發佈前，我希望先完全理解程式碼。",
+        "nextStep": "透過研讀程式碼學習TypeScript，然後完成餘下的新增內容。",
         "currentBlocker": null,
         "milestones": {
           "finish-website-experience": {
@@ -518,9 +597,16 @@ export const JOURNAL_LOCALES = {
           },
           "refine-current-gameplay": {
             "title": "改善現有遊戲體驗"
+          },
+          "understand-code-before-publishing": {
+            "title": "發佈前理解程式碼",
+            "description": "我計劃藉此學習TypeScript。"
           }
         },
         "updates": {
+          "paused-before-publishing": {
+            "text": "暫時停止開發。網站已接近完成，但發佈前我希望先完全理解程式碼，並計劃藉此學習TypeScript。"
+          },
           "website-final-additions": {
             "text": "網站已接近完成。餘下工作包括加入朋友的房屋、修正角色生成位置，以及改善現有遊戲體驗。相關的瀏覽器遊戲會以這些工作為基礎繼續開發。"
           }
@@ -530,9 +616,9 @@ export const JOURNAL_LOCALES = {
       "browser-game": {
         "title": "瀏覽器遊戲",
         "summary": "由GBA風格網站延伸的遊戲，計劃擴展玩法、NPC行為、角色職業，以及支援本機存檔的離線遊玩功能。",
-        "currentFocus": "設計第一版NPC邏輯。目前的動作邏輯尚未以狀態機方式組織。",
+        "currentFocus": "已暫停。暫停前已開始設計第一版NPC邏輯。",
         "nextStep": "先獨立推進NPC邏輯的設計，再決定整體實作方向。",
-        "currentBlocker": null,
+        "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "設計NPC邏輯v1",
@@ -555,6 +641,9 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
+          "development-paused": {
+            "text": "為專注工作上的MCP開發，以及C++和系統設計，暫時停止開發。"
+          },
           "npc-design-underway": {
             "text": "NPC邏輯設計已開始。第一版採用的動作邏輯尚未構成狀態機。離線遊玩、角色職業、擴展玩法，以及存檔匯入／匯出仍屬計劃中的工作。"
           }
@@ -579,6 +668,31 @@ export const JOURNAL_LOCALES = {
           }
         },
         "linkLabels": {}
+      },
+      "ddnet": {
+        "title": "DDNet：C++及系統編程",
+        "summary": "在以C++編寫的開源遊戲DDNet中進行C++及系統編程工作，將技能範疇擴展至AI及後端系統以外。",
+        "currentFocus": "在DDNet程式碼庫中進行C++及系統編程工作。",
+        "nextStep": "實作Issue #10704要求的編輯器控制台指令，並提交Pull Request。",
+        "currentBlocker": null,
+        "milestones": {
+          "implement-editor-console-command": {
+            "title": "實作Issue #10704的編輯器控制台指令",
+            "description": "為地圖編輯器的「unused」設定加入控制台指令。"
+          },
+          "open-pull-request": {
+            "title": "提交Pull Request以供審閱"
+          }
+        },
+        "updates": {
+          "working-on-assigned-issue": {
+            "text": "我已Fork DDNet，並正在處理一個指派給我的Issue，藉此將工作範疇擴展至C++及系統編程。"
+          }
+        },
+        "linkLabels": {
+          "https://github.com/ddnet/ddnet/issues/10704": "DDNet Issue #10704",
+          "https://github.com/Caleb-Leung-Kwan-Ho/ddnet": "我的DDNet Fork"
+        }
       }
     }
   }
@@ -588,14 +702,20 @@ export const JOURNAL_PROJECTS = [
   {
     "id": "anime-mcp",
     "title": "Anime MCP",
-    "status": "in-progress",
-    "featured": true,
-    "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality and combining lexical and embedding scores.",
-    "currentFocus": "Identify retrieval bottlenecks and select embedding models for hybrid-fusion experiments.",
-    "nextStep": "Select the embedding models, run hybrid-fusion experiments, and compare the results with published findings.",
-    "currentBlocker": "The retrieval bottleneck has not yet been identified. Model selection and comparative experiments are needed to investigate it.",
+    "status": "paused",
+    "featured": false,
+    "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality. The ingestion MVP is built, and progress is now slow and occasional.",
+    "currentFocus": "Making small, occasional progress while I focus on C++ and system design.",
+    "nextStep": "When I pick it back up: select embedding models and run hybrid-fusion experiments.",
+    "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
     "relatedProjectIds": [],
     "milestones": [
+      {
+        "id": "build-ingestion-mvp",
+        "title": "Build the ingestion MVP and evaluate chunking",
+        "status": "done",
+        "description": "Preprocessed 30,965 character records into 40,494 embeddable passages and compared 1,000-, 1,500-, and 2,000-character chunks. The 1,500-character baseline kept 94.20% of character biographies and 99.25% of series synopses whole."
+      },
       {
         "id": "evaluation-and-lexical-foundation",
         "title": "Develop the evaluation and lexical-retrieval foundation",
@@ -626,14 +746,10 @@ export const JOURNAL_PROJECTS = [
         "id": "current-research-focus",
         "date": null,
         "isNew": true,
-        "text": "The current priority is understanding retrieval bottlenecks and preparing an embedding-model comparison with hybrid fusion. Model selection and experimental results are pending."
+        "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and the embedding-model comparison and hybrid-fusion experiments come next."
       }
     ],
     "links": [
-      {
-        "label": "Public research notes",
-        "url": "https://github.com/Caleb-Leung-Kwan-Ho/Caleb-Leung-Kwan-Ho"
-      },
       {
         "label": "Research reference: An Analysis of Fusion Functions for Hybrid Retrieval",
         "url": "https://arxiv.org/abs/2210.11934"
@@ -643,11 +759,11 @@ export const JOURNAL_PROJECTS = [
   {
     "id": "gba-website",
     "title": "GBA-style personal website",
-    "status": "in-progress",
+    "status": "paused",
     "featured": false,
     "summary": "A nearly finished personal website with a Game Boy Advance-style experience and A/B controls, running in the browser.",
-    "currentFocus": "Finish the remaining houses, correct character spawning, and improve the existing gameplay.",
-    "nextStep": "Add friends' houses, fix incorrect spawn locations, and refine the current gameplay.",
+    "currentFocus": "Paused. Before I publish it, I want to fully understand the code.",
+    "nextStep": "Work through the code to learn TypeScript, then finish the remaining additions.",
     "currentBlocker": null,
     "relatedProjectIds": [
       "browser-game"
@@ -674,9 +790,20 @@ export const JOURNAL_PROJECTS = [
         "id": "refine-current-gameplay",
         "title": "Improve the existing gameplay",
         "status": "planned"
+      },
+      {
+        "id": "understand-code-before-publishing",
+        "title": "Understand the code before publishing",
+        "status": "planned",
+        "description": "I plan to use this step to learn TypeScript."
       }
     ],
     "updates": [
+      {
+        "id": "paused-before-publishing",
+        "date": null,
+        "text": "Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript."
+      },
       {
         "id": "website-final-additions",
         "date": null,
@@ -688,12 +815,12 @@ export const JOURNAL_PROJECTS = [
   {
     "id": "browser-game",
     "title": "Browser game",
-    "status": "in-progress",
+    "status": "paused",
     "featured": false,
     "summary": "A game growing out of the GBA-style website, with plans for expanded gameplay, NPC behavior, character classes, and offline play with local saves.",
-    "currentFocus": "Design the first version of NPC logic. Its actions are not currently organized as a state machine.",
+    "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
     "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
-    "currentBlocker": null,
+    "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
     "relatedProjectIds": [
       "gba-website"
     ],
@@ -730,6 +857,11 @@ export const JOURNAL_PROJECTS = [
     ],
     "updates": [
       {
+        "id": "development-paused",
+        "date": null,
+        "text": "Paused for now while I focus on MCP work at my job and on C++ and system design."
+      },
+      {
         "id": "npc-design-underway",
         "date": null,
         "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, expanded gameplay, and save-file import/export remain planned work."
@@ -763,32 +895,76 @@ export const JOURNAL_PROJECTS = [
       }
     ],
     "links": []
+  },
+  {
+    "id": "ddnet",
+    "title": "DDNet: C++ and systems programming",
+    "status": "in-progress",
+    "featured": true,
+    "summary": "Expanding my toolkit beyond AI and backend systems by working on C++ and systems programming in DDNet, an open-source game written in C++.",
+    "currentFocus": "Working on C++ and systems programming in the DDNet codebase.",
+    "nextStep": "Implement the editor console command requested in issue #10704 and open a pull request.",
+    "currentBlocker": null,
+    "relatedProjectIds": [],
+    "milestones": [
+      {
+        "id": "implement-editor-console-command",
+        "title": "Implement the editor console command for issue #10704",
+        "status": "in-progress",
+        "description": "Add a console command for the map editor's \"unused\" setting."
+      },
+      {
+        "id": "open-pull-request",
+        "title": "Open a pull request for review",
+        "status": "planned"
+      }
+    ],
+    "updates": [
+      {
+        "id": "working-on-assigned-issue",
+        "date": null,
+        "isNew": true,
+        "text": "I forked DDNet and am working on an issue assigned to me as I expand into C++ and systems programming."
+      }
+    ],
+    "links": [
+      {
+        "label": "DDNet issue #10704",
+        "url": "https://github.com/ddnet/ddnet/issues/10704"
+      },
+      {
+        "label": "My DDNet fork",
+        "url": "https://github.com/Caleb-Leung-Kwan-Ho/ddnet"
+      }
+    ]
   }
 ];
 
 export const JOURNAL_EXCERPTS = {
   "en": {
     "anime-mcp": {
-      "summary": "Developing an anime-character search MCP server with hybrid retrieval.",
-      "currentFocus": "Find retrieval bottlenecks and choose embedding models.",
-      "nextStep": "Run hybrid-fusion experiments and compare findings with published research.",
+      "summary": "An anime-character search MCP server; the ingestion MVP is built.",
+      "currentFocus": "Small, occasional progress while I focus on C++ and system design.",
+      "nextStep": "Select embedding models and run hybrid-fusion experiments.",
       "updates": {
-        "current-research-focus": "Preparing a model comparison; selection and results are pending."
+        "current-research-focus": "Development has slowed; ingestion and chunking evaluation are done."
       }
     },
     "gba-website": {
       "summary": "A nearly finished GBA-style browser website with A/B controls.",
-      "currentFocus": "Finish houses, spawning fixes, and gameplay refinements.",
-      "nextStep": "Add friends' houses and correct spawn locations.",
+      "currentFocus": "Paused until I fully understand the code.",
+      "nextStep": "Learn TypeScript by working through the code.",
       "updates": {
+        "paused-before-publishing": "Paused: understanding the code before publishing.",
         "website-final-additions": "Final additions: friends' houses, spawning fixes, and gameplay."
       }
     },
     "browser-game": {
       "summary": "A browser game growing out of the GBA-style website.",
-      "currentFocus": "Design NPC logic v1; it is not yet a state machine.",
+      "currentFocus": "Paused; NPC logic v1 design had started.",
       "nextStep": "Develop NPC logic before choosing the broader implementation approach.",
       "updates": {
+        "development-paused": "Paused while I focus on MCP work, C++, and system design.",
         "npc-design-underway": "NPC logic underway; expanded gameplay, classes, offline play, and saves planned."
       }
     },
@@ -799,30 +975,40 @@ export const JOURNAL_EXCERPTS = {
       "updates": {
         "project-paused": "Development paused: further research needed."
       }
+    },
+    "ddnet": {
+      "summary": "Working on C++ and systems programming in DDNet.",
+      "currentFocus": "C++ and systems programming in the DDNet codebase.",
+      "nextStep": "Implement the console command for issue #10704 and open a PR.",
+      "updates": {
+        "working-on-assigned-issue": "Forked DDNet and working on an assigned issue."
+      }
     }
   },
   "ja": {
     "anime-mcp": {
-      "summary": "ハイブリッド検索でアニメキャラクターを探すMCPサーバーを開発中。",
-      "currentFocus": "検索のボトルネックを特定し、埋め込みモデルを選定する。",
-      "nextStep": "スコア融合実験を行い、結果を既存研究と比較する。",
+      "summary": "アニメキャラクター検索のMCPサーバー。データ取り込みMVPは完成。",
+      "currentFocus": "C++とシステム設計を優先しつつ、時々少しずつ進める。",
+      "nextStep": "埋め込みモデルを選定し、スコア融合実験を行う。",
       "updates": {
-        "current-research-focus": "モデル比較を準備中。モデルの選定と結果は未確定。"
+        "current-research-focus": "開発ペースを落とし中。取り込みとチャンク評価は完了。"
       }
     },
     "gba-website": {
       "summary": "A/Bボタンで操作するGBA風の個人ウェブサイト。完成間近です。",
-      "currentFocus": "家の追加、出現位置の修正、ゲームプレイの改善。",
-      "nextStep": "友人の家を追加し、誤った出現位置を修正する。",
+      "currentFocus": "コードを十分に理解するまで一時停止中。",
+      "nextStep": "コードを読み込んでTypeScriptを学ぶ。",
       "updates": {
+        "paused-before-publishing": "一時停止中：公開前にコードを理解する。",
         "website-final-additions": "完成に向けて、友人の家・出現位置・ゲームプレイを調整。"
       }
     },
     "browser-game": {
       "summary": "GBA風ウェブサイトを発展させたブラウザーゲーム。",
-      "currentFocus": "NPCロジックv1を設計中。まだステートマシンではありません。",
+      "currentFocus": "一時停止中。NPCロジックv1の設計は開始済み。",
       "nextStep": "全体の実装方針を決める前に、NPCロジックの設計を進める。",
       "updates": {
+        "development-paused": "MCP開発、C++、システム設計を優先するため一時停止中。",
         "npc-design-underway": "NPCロジックを設計中。ゲーム拡張・クラス・オフライン・セーブは計画段階。"
       }
     },
@@ -833,30 +1019,40 @@ export const JOURNAL_EXCERPTS = {
       "updates": {
         "project-paused": "追加調査が必要なため、開発を一時停止中。"
       }
+    },
+    "ddnet": {
+      "summary": "DDNetでC++とシステムプログラミングに取り組む。",
+      "currentFocus": "DDNetのコードベースでC++とシステムプログラミング。",
+      "nextStep": "Issue #10704のコマンドを実装し、PRを作成する。",
+      "updates": {
+        "working-on-assigned-issue": "DDNetをフォークし、担当のIssueに取り組み中。"
+      }
     }
   },
   "zh-HK": {
     "anime-mcp": {
-      "summary": "正在開發以混合檢索搜尋動畫角色的MCP伺服器。",
-      "currentFocus": "找出檢索瓶頸，並選擇嵌入模型。",
-      "nextStep": "進行評分融合實驗，並與已發表的研究比較結果。",
+      "summary": "搜尋動畫角色的MCP伺服器；資料匯入MVP已完成。",
+      "currentFocus": "專注C++及系統設計之餘，不時作出小量進展。",
+      "nextStep": "選擇嵌入模型，並進行評分融合實驗。",
       "updates": {
-        "current-research-focus": "準備模型比較；模型選擇及結果仍未確定。"
+        "current-research-focus": "開發步伐放慢；資料匯入及分塊評估已完成。"
       }
     },
     "gba-website": {
       "summary": "接近完成的GBA風格瀏覽器個人網站，提供A/B按鈕操作。",
-      "currentFocus": "完成房屋、修正生成位置，並改善遊戲體驗。",
-      "nextStep": "加入朋友的房屋，並修正錯誤的生成位置。",
+      "currentFocus": "暫停中，先完全理解程式碼。",
+      "nextStep": "透過研讀程式碼學習TypeScript。",
       "updates": {
+        "paused-before-publishing": "已暫停：發佈前先理解程式碼。",
         "website-final-additions": "最後新增與修正：朋友的房屋、生成位置及遊戲體驗。"
       }
     },
     "browser-game": {
       "summary": "由GBA風格網站延伸的瀏覽器遊戲。",
-      "currentFocus": "正在設計NPC邏輯v1；目前並非狀態機。",
+      "currentFocus": "已暫停；NPC邏輯v1已開始設計。",
       "nextStep": "先推進NPC邏輯設計，再決定整體實作方向。",
       "updates": {
+        "development-paused": "為專注MCP開發、C++及系統設計而暫停。",
         "npc-design-underway": "NPC邏輯設計中；擴展玩法、職業、離線遊玩及存檔仍屬計劃。"
       }
     },
@@ -866,6 +1062,14 @@ export const JOURNAL_EXCERPTS = {
       "nextStep": "先進行更多研究，再決定如何恢復開發。",
       "updates": {
         "project-paused": "需要進一步研究，開發已暫停。"
+      }
+    },
+    "ddnet": {
+      "summary": "在DDNet進行C++及系統編程工作。",
+      "currentFocus": "在DDNet程式碼庫進行C++及系統編程。",
+      "nextStep": "實作Issue #10704的指令，並提交PR。",
+      "updates": {
+        "working-on-assigned-issue": "已Fork DDNet，正處理指派給我的Issue。"
       }
     }
   }

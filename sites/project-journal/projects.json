@@ -4,14 +4,20 @@
     {
       "id": "anime-mcp",
       "title": "Anime MCP",
-      "status": "in-progress",
-      "featured": true,
-      "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality and combining lexical and embedding scores.",
-      "currentFocus": "Identify retrieval bottlenecks and select embedding models for hybrid-fusion experiments.",
-      "nextStep": "Select the embedding models, run hybrid-fusion experiments, and compare the results with published findings.",
-      "currentBlocker": "The retrieval bottleneck has not yet been identified. Model selection and comparative experiments are needed to investigate it.",
+      "status": "paused",
+      "featured": false,
+      "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality. The ingestion MVP is built, and progress is now slow and occasional.",
+      "currentFocus": "Making small, occasional progress while I focus on C++ and system design.",
+      "nextStep": "When I pick it back up: select embedding models and run hybrid-fusion experiments.",
+      "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
       "relatedProjectIds": [],
       "milestones": [
+        {
+          "id": "build-ingestion-mvp",
+          "title": "Build the ingestion MVP and evaluate chunking",
+          "status": "done",
+          "description": "Preprocessed 30,965 character records into 40,494 embeddable passages and compared 1,000-, 1,500-, and 2,000-character chunks. The 1,500-character baseline kept 94.20% of character biographies and 99.25% of series synopses whole."
+        },
         {
           "id": "evaluation-and-lexical-foundation",
           "title": "Develop the evaluation and lexical-retrieval foundation",
@@ -42,14 +48,10 @@
           "id": "current-research-focus",
           "date": null,
           "isNew": true,
-          "text": "The current priority is understanding retrieval bottlenecks and preparing an embedding-model comparison with hybrid fusion. Model selection and experimental results are pending."
+          "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and the embedding-model comparison and hybrid-fusion experiments come next."
         }
       ],
       "links": [
-        {
-          "label": "Public research notes",
-          "url": "https://github.com/Caleb-Leung-Kwan-Ho/Caleb-Leung-Kwan-Ho"
-        },
         {
           "label": "Research reference: An Analysis of Fusion Functions for Hybrid Retrieval",
           "url": "https://arxiv.org/abs/2210.11934"
@@ -59,11 +61,11 @@
     {
       "id": "gba-website",
       "title": "GBA-style personal website",
-      "status": "in-progress",
+      "status": "paused",
       "featured": false,
       "summary": "A nearly finished personal website with a Game Boy Advance-style experience and A/B controls, running in the browser.",
-      "currentFocus": "Finish the remaining houses, correct character spawning, and improve the existing gameplay.",
-      "nextStep": "Add friends' houses, fix incorrect spawn locations, and refine the current gameplay.",
+      "currentFocus": "Paused. Before I publish it, I want to fully understand the code.",
+      "nextStep": "Work through the code to learn TypeScript, then finish the remaining additions.",
       "currentBlocker": null,
       "relatedProjectIds": ["browser-game"],
       "milestones": [
@@ -88,9 +90,20 @@
           "id": "refine-current-gameplay",
           "title": "Improve the existing gameplay",
           "status": "planned"
+        },
+        {
+          "id": "understand-code-before-publishing",
+          "title": "Understand the code before publishing",
+          "status": "planned",
+          "description": "I plan to use this step to learn TypeScript."
         }
       ],
       "updates": [
+        {
+          "id": "paused-before-publishing",
+          "date": null,
+          "text": "Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript."
+        },
         {
           "id": "website-final-additions",
           "date": null,
@@ -102,12 +115,12 @@
     {
       "id": "browser-game",
       "title": "Browser game",
-      "status": "in-progress",
+      "status": "paused",
       "featured": false,
       "summary": "A game growing out of the GBA-style website, with plans for expanded gameplay, NPC behavior, character classes, and offline play with local saves.",
-      "currentFocus": "Design the first version of NPC logic. Its actions are not currently organized as a state machine.",
+      "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
       "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
-      "currentBlocker": null,
+      "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
       "relatedProjectIds": ["gba-website"],
       "milestones": [
         {
@@ -142,6 +155,11 @@
       ],
       "updates": [
         {
+          "id": "development-paused",
+          "date": null,
+          "text": "Paused for now while I focus on MCP work at my job and on C++ and system design."
+        },
+        {
           "id": "npc-design-underway",
           "date": null,
           "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, expanded gameplay, and save-file import/export remain planned work."
@@ -175,6 +193,48 @@
         }
       ],
       "links": []
+    },
+    {
+      "id": "ddnet",
+      "title": "DDNet: C++ and systems programming",
+      "status": "in-progress",
+      "featured": true,
+      "summary": "Expanding my toolkit beyond AI and backend systems by working on C++ and systems programming in DDNet, an open-source game written in C++.",
+      "currentFocus": "Working on C++ and systems programming in the DDNet codebase.",
+      "nextStep": "Implement the editor console command requested in issue #10704 and open a pull request.",
+      "currentBlocker": null,
+      "relatedProjectIds": [],
+      "milestones": [
+        {
+          "id": "implement-editor-console-command",
+          "title": "Implement the editor console command for issue #10704",
+          "status": "in-progress",
+          "description": "Add a console command for the map editor's \"unused\" setting."
+        },
+        {
+          "id": "open-pull-request",
+          "title": "Open a pull request for review",
+          "status": "planned"
+        }
+      ],
+      "updates": [
+        {
+          "id": "working-on-assigned-issue",
+          "date": null,
+          "isNew": true,
+          "text": "I forked DDNet and am working on an issue assigned to me as I expand into C++ and systems programming."
+        }
+      ],
+      "links": [
+        {
+          "label": "DDNet issue #10704",
+          "url": "https://github.com/ddnet/ddnet/issues/10704"
+        },
+        {
+          "label": "My DDNet fork",
+          "url": "https://github.com/Caleb-Leung-Kwan-Ho/ddnet"
+        }
+      ]
     }
   ]
 }

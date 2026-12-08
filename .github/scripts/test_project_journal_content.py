@@ -253,7 +253,7 @@ class JournalTests(unittest.TestCase):
 
     def test_fifty_projects_need_only_data_records(self) -> None:
         source = deepcopy(self.data["projects"][0])
-        for number in range(46):
+        for number in range(50 - len(self.data["projects"])):
             project = deepcopy(source)
             project.update(id=f"extra-project-{number}", featured=False, title=f"Extra project {number}", relatedProjectIds=[])
             self.data["projects"].append(project)
