@@ -135,6 +135,10 @@
         "understand-code-before-publishing": {
           "title": "Understand the code before publishing",
           "description": "I plan to use this step to learn TypeScript."
+        },
+        "rebuild-on-game-engine": {
+          "title": "Rebuild the website on the browser game engine",
+          "description": "Move the website onto the engine once the engine is ready."
         }
       },
       "updates": {
@@ -142,25 +146,25 @@
           "text": "Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript."
         },
         "website-final-additions": {
-          "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay. The related browser game builds on this work."
+          "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay."
         }
       },
       "linkLabels": {}
     },
     "browser-game": {
-      "title": "Browser game",
-      "summary": "A game growing out of the GBA-style website, with plans for expanded gameplay, NPC behavior, character classes, and offline play with local saves.",
+      "title": "Browser game engine",
+      "summary": "A simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it. Plans include NPC behavior, character classes, and offline play with local saves.",
       "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
       "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
       "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
       "milestones": {
         "design-npc-logic-v1": {
           "title": "Design NPC logic v1",
-          "description": "Initial action logic is being designed. The current version is not a state machine."
+          "description": "Initial action logic was being designed when the project paused. The current version is not a state machine."
         },
         "develop-typescript-gameplay": {
-          "title": "Develop expanded gameplay in TypeScript",
-          "description": "Build on the website's browser-based foundation and GBA-style controls."
+          "title": "Let people create GBA-style games in TypeScript",
+          "description": "The engine's main goal: a simple way to build GBA-style browser games in TypeScript."
         },
         "add-character-classes": {
           "title": "Add a character class system"
@@ -175,11 +179,14 @@
         }
       },
       "updates": {
+        "engine-direction": {
+          "text": "The project is now a simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it."
+        },
         "development-paused": {
           "text": "Paused for now while I focus on MCP work at my job and on C++ and system design."
         },
         "npc-design-underway": {
-          "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, expanded gameplay, and save-file import/export remain planned work."
+          "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, TypeScript game creation, and save-file import/export remain planned work."
         }
       },
       "linkLabels": {}

@@ -18,12 +18,13 @@
       }
     },
     "browser-game": {
-      "summary": "A browser game growing out of the GBA-style website.",
+      "summary": "A simple browser engine for making GBA-style games in TypeScript.",
       "currentFocus": "Paused; NPC logic v1 design had started.",
       "nextStep": "Develop NPC logic before choosing the broader implementation approach.",
       "updates": {
+        "engine-direction": "Now a game engine; the GBA-style website will build on it.",
         "development-paused": "Paused while I focus on MCP work, C++, and system design.",
-        "npc-design-underway": "NPC logic underway; expanded gameplay, classes, offline play, and saves planned."
+        "npc-design-underway": "NPC logic started; TypeScript game creation, classes, offline play, and saves planned."
       }
     },
     "gluonagent": {
@@ -62,12 +63,13 @@
       }
     },
     "browser-game": {
-      "summary": "GBA風ウェブサイトを発展させたブラウザーゲーム。",
+      "summary": "TypeScriptでGBA風ゲームを作るブラウザーエンジン。",
       "currentFocus": "一時停止中。NPCロジックv1の設計は開始済み。",
       "nextStep": "全体の実装方針を決める前に、NPCロジックの設計を進める。",
       "updates": {
+        "engine-direction": "ゲームエンジンへ方針変更。GBA風サイトはこの上に構築予定。",
         "development-paused": "MCP開発、C++、システム設計を優先するため一時停止中。",
-        "npc-design-underway": "NPCロジックを設計中。ゲーム拡張・クラス・オフライン・セーブは計画段階。"
+        "npc-design-underway": "NPCロジックを設計開始。TypeScriptでのゲーム制作・クラス・オフライン・セーブは計画段階。"
       }
     },
     "gluonagent": {
@@ -106,12 +108,13 @@
       }
     },
     "browser-game": {
-      "summary": "由GBA風格網站延伸的瀏覽器遊戲。",
+      "summary": "以TypeScript製作GBA風格遊戲的簡單瀏覽器引擎。",
       "currentFocus": "已暫停；NPC邏輯v1已開始設計。",
       "nextStep": "先推進NPC邏輯設計，再決定整體實作方向。",
       "updates": {
+        "engine-direction": "改為遊戲引擎；GBA風格網站將建於其上。",
         "development-paused": "為專注MCP開發、C++及系統設計而暫停。",
-        "npc-design-underway": "NPC邏輯設計中；擴展玩法、職業、離線遊玩及存檔仍屬計劃。"
+        "npc-design-underway": "NPC邏輯已開始設計；TypeScript遊戲製作、職業、離線遊玩及存檔仍屬計劃。"
       }
     },
     "gluonagent": {

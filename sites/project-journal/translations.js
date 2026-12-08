@@ -137,6 +137,10 @@ export const JOURNAL_LOCALES = {
           "understand-code-before-publishing": {
             "title": "Understand the code before publishing",
             "description": "I plan to use this step to learn TypeScript."
+          },
+          "rebuild-on-game-engine": {
+            "title": "Rebuild the website on the browser game engine",
+            "description": "Move the website onto the engine once the engine is ready."
           }
         },
         "updates": {
@@ -144,25 +148,25 @@ export const JOURNAL_LOCALES = {
             "text": "Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript."
           },
           "website-final-additions": {
-            "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay. The related browser game builds on this work."
+            "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay."
           }
         },
         "linkLabels": {}
       },
       "browser-game": {
-        "title": "Browser game",
-        "summary": "A game growing out of the GBA-style website, with plans for expanded gameplay, NPC behavior, character classes, and offline play with local saves.",
+        "title": "Browser game engine",
+        "summary": "A simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it. Plans include NPC behavior, character classes, and offline play with local saves.",
         "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
         "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
         "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "Design NPC logic v1",
-            "description": "Initial action logic is being designed. The current version is not a state machine."
+            "description": "Initial action logic was being designed when the project paused. The current version is not a state machine."
           },
           "develop-typescript-gameplay": {
-            "title": "Develop expanded gameplay in TypeScript",
-            "description": "Build on the website's browser-based foundation and GBA-style controls."
+            "title": "Let people create GBA-style games in TypeScript",
+            "description": "The engine's main goal: a simple way to build GBA-style browser games in TypeScript."
           },
           "add-character-classes": {
             "title": "Add a character class system"
@@ -177,11 +181,14 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
+          "engine-direction": {
+            "text": "The project is now a simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it."
+          },
           "development-paused": {
             "text": "Paused for now while I focus on MCP work at my job and on C++ and system design."
           },
           "npc-design-underway": {
-            "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, expanded gameplay, and save-file import/export remain planned work."
+            "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, TypeScript game creation, and save-file import/export remain planned work."
           }
         },
         "linkLabels": {}
@@ -369,6 +376,10 @@ export const JOURNAL_LOCALES = {
           "understand-code-before-publishing": {
             "title": "公開前にコードを理解する",
             "description": "このステップをTypeScriptの学習に活用する予定です。"
+          },
+          "rebuild-on-game-engine": {
+            "title": "ブラウザーゲームエンジン上でウェブサイトを作り直す",
+            "description": "エンジンの準備ができたら、ウェブサイトをエンジン上に移行する。"
           }
         },
         "updates": {
@@ -376,25 +387,25 @@ export const JOURNAL_LOCALES = {
             "text": "現在は一時停止しています。ウェブサイトは完成間近ですが、公開する前にコードを十分に理解したいと考えており、TypeScriptの学習にも活用する予定です。"
           },
           "website-final-additions": {
-            "text": "ウェブサイトは完成間近です。残りの作業は、友人の家の追加、出現位置の修正、現在のゲームプレイの改善です。関連するブラウザーゲームは、この取り組みを土台にしています。"
+            "text": "ウェブサイトは完成間近です。残りの作業は、友人の家の追加、出現位置の修正、現在のゲームプレイの改善です。"
           }
         },
         "linkLabels": {}
       },
       "browser-game": {
-        "title": "ブラウザーゲーム",
-        "summary": "GBA風ウェブサイトを発展させたゲーム。ゲームプレイの拡張、NPCの行動、キャラクターのクラス、ローカルセーブ付きのオフラインプレイを計画しています。",
+        "title": "ブラウザーゲームエンジン",
+        "summary": "TypeScriptでGBA風のゲームを作れる、シンプルなブラウザーゲームエンジン。GBA風の個人ウェブサイトは、このエンジンの上に構築する予定です。NPCの行動、キャラクターのクラス、ローカルセーブ付きのオフラインプレイも計画しています。",
         "currentFocus": "一時停止中。NPCロジックの最初のバージョンの設計を始めたところでした。",
         "nextStep": "全体の実装方針を決める前に、NPCロジックの設計を単独で進める。",
         "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "NPCロジックv1を設計する",
-            "description": "初期の行動ロジックを設計中です。現在のバージョンはステートマシンではありません。"
+            "description": "一時停止の時点で、初期の行動ロジックを設計していました。現在のバージョンはステートマシンではありません。"
           },
           "develop-typescript-gameplay": {
-            "title": "TypeScriptでゲームプレイを拡張する",
-            "description": "ウェブサイトのブラウザー基盤とGBA風の操作を土台に開発する。"
+            "title": "TypeScriptでGBA風ゲームを作れるようにする",
+            "description": "エンジンの主な目標は、TypeScriptでGBA風のブラウザーゲームを簡単に作れるようにすることです。"
           },
           "add-character-classes": {
             "title": "キャラクターのクラスシステムを追加する"
@@ -409,11 +420,14 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
+          "engine-direction": {
+            "text": "このプロジェクトは、TypeScriptでGBA風のゲームを作れるシンプルなブラウザーゲームエンジンになりました。GBA風の個人ウェブサイトは、このエンジンの上に構築する予定です。"
+          },
           "development-paused": {
             "text": "仕事でのMCP開発と、C++およびシステム設計に集中するため、現在は一時停止しています。"
           },
           "npc-design-underway": {
-            "text": "NPCロジックの設計を開始しました。最初のバージョンの行動は、まだステートマシンにはなっていません。オフラインプレイ、キャラクターのクラス、ゲームプレイの拡張、セーブファイルの入出力は今後の計画です。"
+            "text": "NPCロジックの設計を開始しました。最初のバージョンの行動は、まだステートマシンにはなっていません。オフラインプレイ、キャラクターのクラス、TypeScriptでのゲーム制作、セーブファイルの入出力は今後の計画です。"
           }
         },
         "linkLabels": {}
@@ -601,6 +615,10 @@ export const JOURNAL_LOCALES = {
           "understand-code-before-publishing": {
             "title": "發佈前理解程式碼",
             "description": "我計劃藉此學習TypeScript。"
+          },
+          "rebuild-on-game-engine": {
+            "title": "以瀏覽器遊戲引擎重建網站",
+            "description": "待引擎準備就緒後，把網站遷移到引擎上。"
           }
         },
         "updates": {
@@ -608,25 +626,25 @@ export const JOURNAL_LOCALES = {
             "text": "暫時停止開發。網站已接近完成，但發佈前我希望先完全理解程式碼，並計劃藉此學習TypeScript。"
           },
           "website-final-additions": {
-            "text": "網站已接近完成。餘下工作包括加入朋友的房屋、修正角色生成位置，以及改善現有遊戲體驗。相關的瀏覽器遊戲會以這些工作為基礎繼續開發。"
+            "text": "網站已接近完成。餘下工作包括加入朋友的房屋、修正角色生成位置，以及改善現有遊戲體驗。"
           }
         },
         "linkLabels": {}
       },
       "browser-game": {
-        "title": "瀏覽器遊戲",
-        "summary": "由GBA風格網站延伸的遊戲，計劃擴展玩法、NPC行為、角色職業，以及支援本機存檔的離線遊玩功能。",
+        "title": "瀏覽器遊戲引擎",
+        "summary": "一個簡單的瀏覽器遊戲引擎，讓人以TypeScript製作GBA風格遊戲。我計劃在這個引擎上建構GBA風格個人網站，並計劃加入NPC行為、角色職業，以及支援本機存檔的離線遊玩功能。",
         "currentFocus": "已暫停。暫停前已開始設計第一版NPC邏輯。",
         "nextStep": "先獨立推進NPC邏輯的設計，再決定整體實作方向。",
         "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "設計NPC邏輯v1",
-            "description": "正在設計初步的動作邏輯。目前版本並非狀態機。"
+            "description": "暫停時正在設計初步的動作邏輯。目前版本並非狀態機。"
           },
           "develop-typescript-gameplay": {
-            "title": "以TypeScript擴展遊戲玩法",
-            "description": "以網站的瀏覽器基礎及GBA風格操作為基礎繼續開發。"
+            "title": "讓人以TypeScript製作GBA風格遊戲",
+            "description": "引擎的主要目標，是提供以TypeScript製作GBA風格瀏覽器遊戲的簡單方法。"
           },
           "add-character-classes": {
             "title": "加入角色職業系統"
@@ -641,11 +659,14 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
+          "engine-direction": {
+            "text": "這個項目現已改為一個簡單的瀏覽器遊戲引擎，讓人以TypeScript製作GBA風格遊戲。我計劃在這個引擎上建構GBA風格個人網站。"
+          },
           "development-paused": {
             "text": "為專注工作上的MCP開發，以及C++和系統設計，暫時停止開發。"
           },
           "npc-design-underway": {
-            "text": "NPC邏輯設計已開始。第一版採用的動作邏輯尚未構成狀態機。離線遊玩、角色職業、擴展玩法，以及存檔匯入／匯出仍屬計劃中的工作。"
+            "text": "NPC邏輯設計已開始。第一版採用的動作邏輯尚未構成狀態機。離線遊玩、角色職業、以TypeScript製作遊戲，以及存檔匯入／匯出仍屬計劃中的工作。"
           }
         },
         "linkLabels": {}
@@ -719,7 +740,7 @@ export const JOURNAL_PROJECTS = [
       {
         "id": "evaluation-and-lexical-foundation",
         "title": "Develop the evaluation and lexical-retrieval foundation",
-        "status": "in-progress",
+        "status": "paused",
         "description": "Build the evaluation setup and lexical-retrieval baseline for comparing retrieval approaches."
       },
       {
@@ -772,7 +793,7 @@ export const JOURNAL_PROJECTS = [
       {
         "id": "finish-website-experience",
         "title": "Finish the browser-based website experience",
-        "status": "in-progress",
+        "status": "paused",
         "description": "The existing experience is nearly complete, with a small set of additions and fixes remaining."
       },
       {
@@ -796,6 +817,12 @@ export const JOURNAL_PROJECTS = [
         "title": "Understand the code before publishing",
         "status": "planned",
         "description": "I plan to use this step to learn TypeScript."
+      },
+      {
+        "id": "rebuild-on-game-engine",
+        "title": "Rebuild the website on the browser game engine",
+        "status": "planned",
+        "description": "Move the website onto the engine once the engine is ready."
       }
     ],
     "updates": [
@@ -807,17 +834,17 @@ export const JOURNAL_PROJECTS = [
       {
         "id": "website-final-additions",
         "date": null,
-        "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay. The related browser game builds on this work."
+        "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay."
       }
     ],
     "links": []
   },
   {
     "id": "browser-game",
-    "title": "Browser game",
+    "title": "Browser game engine",
     "status": "paused",
     "featured": false,
-    "summary": "A game growing out of the GBA-style website, with plans for expanded gameplay, NPC behavior, character classes, and offline play with local saves.",
+    "summary": "A simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it. Plans include NPC behavior, character classes, and offline play with local saves.",
     "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
     "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
     "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
@@ -828,14 +855,14 @@ export const JOURNAL_PROJECTS = [
       {
         "id": "design-npc-logic-v1",
         "title": "Design NPC logic v1",
-        "status": "in-progress",
-        "description": "Initial action logic is being designed. The current version is not a state machine."
+        "status": "paused",
+        "description": "Initial action logic was being designed when the project paused. The current version is not a state machine."
       },
       {
         "id": "develop-typescript-gameplay",
-        "title": "Develop expanded gameplay in TypeScript",
+        "title": "Let people create GBA-style games in TypeScript",
         "status": "planned",
-        "description": "Build on the website's browser-based foundation and GBA-style controls."
+        "description": "The engine's main goal: a simple way to build GBA-style browser games in TypeScript."
       },
       {
         "id": "add-character-classes",
@@ -857,6 +884,11 @@ export const JOURNAL_PROJECTS = [
     ],
     "updates": [
       {
+        "id": "engine-direction",
+        "date": null,
+        "text": "The project is now a simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it."
+      },
+      {
         "id": "development-paused",
         "date": null,
         "text": "Paused for now while I focus on MCP work at my job and on C++ and system design."
@@ -864,7 +896,7 @@ export const JOURNAL_PROJECTS = [
       {
         "id": "npc-design-underway",
         "date": null,
-        "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, expanded gameplay, and save-file import/export remain planned work."
+        "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, TypeScript game creation, and save-file import/export remain planned work."
       }
     ],
     "links": []
@@ -960,12 +992,13 @@ export const JOURNAL_EXCERPTS = {
       }
     },
     "browser-game": {
-      "summary": "A browser game growing out of the GBA-style website.",
+      "summary": "A simple browser engine for making GBA-style games in TypeScript.",
       "currentFocus": "Paused; NPC logic v1 design had started.",
       "nextStep": "Develop NPC logic before choosing the broader implementation approach.",
       "updates": {
+        "engine-direction": "Now a game engine; the GBA-style website will build on it.",
         "development-paused": "Paused while I focus on MCP work, C++, and system design.",
-        "npc-design-underway": "NPC logic underway; expanded gameplay, classes, offline play, and saves planned."
+        "npc-design-underway": "NPC logic started; TypeScript game creation, classes, offline play, and saves planned."
       }
     },
     "gluonagent": {
@@ -1004,12 +1037,13 @@ export const JOURNAL_EXCERPTS = {
       }
     },
     "browser-game": {
-      "summary": "GBA風ウェブサイトを発展させたブラウザーゲーム。",
+      "summary": "TypeScriptでGBA風ゲームを作るブラウザーエンジン。",
       "currentFocus": "一時停止中。NPCロジックv1の設計は開始済み。",
       "nextStep": "全体の実装方針を決める前に、NPCロジックの設計を進める。",
       "updates": {
+        "engine-direction": "ゲームエンジンへ方針変更。GBA風サイトはこの上に構築予定。",
         "development-paused": "MCP開発、C++、システム設計を優先するため一時停止中。",
-        "npc-design-underway": "NPCロジックを設計中。ゲーム拡張・クラス・オフライン・セーブは計画段階。"
+        "npc-design-underway": "NPCロジックを設計開始。TypeScriptでのゲーム制作・クラス・オフライン・セーブは計画段階。"
       }
     },
     "gluonagent": {
@@ -1048,12 +1082,13 @@ export const JOURNAL_EXCERPTS = {
       }
     },
     "browser-game": {
-      "summary": "由GBA風格網站延伸的瀏覽器遊戲。",
+      "summary": "以TypeScript製作GBA風格遊戲的簡單瀏覽器引擎。",
       "currentFocus": "已暫停；NPC邏輯v1已開始設計。",
       "nextStep": "先推進NPC邏輯設計，再決定整體實作方向。",
       "updates": {
+        "engine-direction": "改為遊戲引擎；GBA風格網站將建於其上。",
         "development-paused": "為專注MCP開發、C++及系統設計而暫停。",
-        "npc-design-underway": "NPC邏輯設計中；擴展玩法、職業、離線遊玩及存檔仍屬計劃。"
+        "npc-design-underway": "NPC邏輯已開始設計；TypeScript遊戲製作、職業、離線遊玩及存檔仍屬計劃。"
       }
     },
     "gluonagent": {

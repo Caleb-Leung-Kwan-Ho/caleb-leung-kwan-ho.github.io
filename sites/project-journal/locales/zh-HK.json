@@ -135,6 +135,10 @@
         "understand-code-before-publishing": {
           "title": "發佈前理解程式碼",
           "description": "我計劃藉此學習TypeScript。"
+        },
+        "rebuild-on-game-engine": {
+          "title": "以瀏覽器遊戲引擎重建網站",
+          "description": "待引擎準備就緒後，把網站遷移到引擎上。"
         }
       },
       "updates": {
@@ -142,25 +146,25 @@
           "text": "暫時停止開發。網站已接近完成，但發佈前我希望先完全理解程式碼，並計劃藉此學習TypeScript。"
         },
         "website-final-additions": {
-          "text": "網站已接近完成。餘下工作包括加入朋友的房屋、修正角色生成位置，以及改善現有遊戲體驗。相關的瀏覽器遊戲會以這些工作為基礎繼續開發。"
+          "text": "網站已接近完成。餘下工作包括加入朋友的房屋、修正角色生成位置，以及改善現有遊戲體驗。"
         }
       },
       "linkLabels": {}
     },
     "browser-game": {
-      "title": "瀏覽器遊戲",
-      "summary": "由GBA風格網站延伸的遊戲，計劃擴展玩法、NPC行為、角色職業，以及支援本機存檔的離線遊玩功能。",
+      "title": "瀏覽器遊戲引擎",
+      "summary": "一個簡單的瀏覽器遊戲引擎，讓人以TypeScript製作GBA風格遊戲。我計劃在這個引擎上建構GBA風格個人網站，並計劃加入NPC行為、角色職業，以及支援本機存檔的離線遊玩功能。",
       "currentFocus": "已暫停。暫停前已開始設計第一版NPC邏輯。",
       "nextStep": "先獨立推進NPC邏輯的設計，再決定整體實作方向。",
       "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。",
       "milestones": {
         "design-npc-logic-v1": {
           "title": "設計NPC邏輯v1",
-          "description": "正在設計初步的動作邏輯。目前版本並非狀態機。"
+          "description": "暫停時正在設計初步的動作邏輯。目前版本並非狀態機。"
         },
         "develop-typescript-gameplay": {
-          "title": "以TypeScript擴展遊戲玩法",
-          "description": "以網站的瀏覽器基礎及GBA風格操作為基礎繼續開發。"
+          "title": "讓人以TypeScript製作GBA風格遊戲",
+          "description": "引擎的主要目標，是提供以TypeScript製作GBA風格瀏覽器遊戲的簡單方法。"
         },
         "add-character-classes": {
           "title": "加入角色職業系統"
@@ -175,11 +179,14 @@
         }
       },
       "updates": {
+        "engine-direction": {
+          "text": "這個項目現已改為一個簡單的瀏覽器遊戲引擎，讓人以TypeScript製作GBA風格遊戲。我計劃在這個引擎上建構GBA風格個人網站。"
+        },
         "development-paused": {
           "text": "為專注工作上的MCP開發，以及C++和系統設計，暫時停止開發。"
         },
         "npc-design-underway": {
-          "text": "NPC邏輯設計已開始。第一版採用的動作邏輯尚未構成狀態機。離線遊玩、角色職業、擴展玩法，以及存檔匯入／匯出仍屬計劃中的工作。"
+          "text": "NPC邏輯設計已開始。第一版採用的動作邏輯尚未構成狀態機。離線遊玩、角色職業、以TypeScript製作遊戲，以及存檔匯入／匯出仍屬計劃中的工作。"
         }
       },
       "linkLabels": {}

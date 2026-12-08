@@ -21,7 +21,7 @@
         {
           "id": "evaluation-and-lexical-foundation",
           "title": "Develop the evaluation and lexical-retrieval foundation",
-          "status": "in-progress",
+          "status": "paused",
           "description": "Build the evaluation setup and lexical-retrieval baseline for comparing retrieval approaches."
         },
         {
@@ -72,7 +72,7 @@
         {
           "id": "finish-website-experience",
           "title": "Finish the browser-based website experience",
-          "status": "in-progress",
+          "status": "paused",
           "description": "The existing experience is nearly complete, with a small set of additions and fixes remaining."
         },
         {
@@ -96,6 +96,12 @@
           "title": "Understand the code before publishing",
           "status": "planned",
           "description": "I plan to use this step to learn TypeScript."
+        },
+        {
+          "id": "rebuild-on-game-engine",
+          "title": "Rebuild the website on the browser game engine",
+          "status": "planned",
+          "description": "Move the website onto the engine once the engine is ready."
         }
       ],
       "updates": [
@@ -107,17 +113,17 @@
         {
           "id": "website-final-additions",
           "date": null,
-          "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay. The related browser game builds on this work."
+          "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay."
         }
       ],
       "links": []
     },
     {
       "id": "browser-game",
-      "title": "Browser game",
+      "title": "Browser game engine",
       "status": "paused",
       "featured": false,
-      "summary": "A game growing out of the GBA-style website, with plans for expanded gameplay, NPC behavior, character classes, and offline play with local saves.",
+      "summary": "A simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it. Plans include NPC behavior, character classes, and offline play with local saves.",
       "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
       "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
       "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
@@ -126,14 +132,14 @@
         {
           "id": "design-npc-logic-v1",
           "title": "Design NPC logic v1",
-          "status": "in-progress",
-          "description": "Initial action logic is being designed. The current version is not a state machine."
+          "status": "paused",
+          "description": "Initial action logic was being designed when the project paused. The current version is not a state machine."
         },
         {
           "id": "develop-typescript-gameplay",
-          "title": "Develop expanded gameplay in TypeScript",
+          "title": "Let people create GBA-style games in TypeScript",
           "status": "planned",
-          "description": "Build on the website's browser-based foundation and GBA-style controls."
+          "description": "The engine's main goal: a simple way to build GBA-style browser games in TypeScript."
         },
         {
           "id": "add-character-classes",
@@ -155,6 +161,11 @@
       ],
       "updates": [
         {
+          "id": "engine-direction",
+          "date": null,
+          "text": "The project is now a simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it."
+        },
+        {
           "id": "development-paused",
           "date": null,
           "text": "Paused for now while I focus on MCP work at my job and on C++ and system design."
@@ -162,7 +173,7 @@
         {
           "id": "npc-design-underway",
           "date": null,
-          "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, expanded gameplay, and save-file import/export remain planned work."
+          "text": "NPC logic design has started. The first version uses actions that are not yet a state machine. Offline play, character classes, TypeScript game creation, and save-file import/export remain planned work."
         }
       ],
       "links": []
