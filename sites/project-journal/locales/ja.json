@@ -78,7 +78,7 @@
       "title": "Anime MCP",
       "summary": "アニメキャラクターを検索するMCPサーバー。検索品質の向上に取り組んでいます。データ取り込みのMVPは完成しており、現在は少しずつ進めています。",
       "currentFocus": "C++とシステム設計に重点を置きながら、時々少しずつ進める。",
-      "nextStep": "再開したら、埋め込みモデルを選定してスコア融合実験を行う。",
+      "nextStep": "再開したら、埋め込みモデルを選定する。",
       "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。",
       "milestones": {
         "build-ingestion-mvp": {
@@ -92,30 +92,20 @@
         "select-embedding-models": {
           "title": "埋め込みモデルを選定する",
           "description": "モデル名と最終的な比較対象は未定です。"
-        },
-        "run-hybrid-fusion-experiments": {
-          "title": "ハイブリッド検索のスコア融合実験を行う",
-          "description": "検索性能を評価し、どこにボトルネックがあるかを調べる。"
-        },
-        "interpret-experiment-results": {
-          "title": "実験結果を既存研究と比較する",
-          "description": "既存研究の知見がアニメ検索にも当てはまるかを検討し、実験で確認できた違いを記録する。結果はまだ出ていません。"
         }
       },
       "updates": {
         "current-research-focus": {
-          "text": "C++とシステム設計に重点を置いているため、開発のペースを落としています。今後も時々少しずつ進めます。データ取り込みのMVPとチャンク分割の評価は完了しており、次は埋め込みモデルの比較とスコア融合実験です。"
+          "text": "C++とシステム設計に重点を置いているため、開発のペースを落としています。今後も時々少しずつ進めます。データ取り込みのMVPとチャンク分割の評価は完了しており、次は埋め込みモデルの選定です。"
         }
       },
-      "linkLabels": {
-        "https://arxiv.org/abs/2210.11934": "参考論文：An Analysis of Fusion Functions for Hybrid Retrieval"
-      }
+      "linkLabels": {}
     },
     "gba-website": {
       "title": "GBA風の個人ウェブサイト",
-      "summary": "ブラウザーで動作する、ゲームボーイアドバンス風の個人ウェブサイト。A/Bボタンで操作でき、完成間近です。",
-      "currentFocus": "一時停止中。公開する前に、コードを十分に理解したいと考えています。",
-      "nextStep": "コードを読み込んでTypeScriptを学び、その後で残りの追加作業を仕上げる。",
+      "summary": "友人のために作った、完成間近のGBA風個人ウェブサイト。ブラウザーで動作し、A/Bボタンで操作できます。",
+      "currentFocus": "一時停止中。友人の準備ができ次第、公開します。",
+      "nextStep": "友人の希望に合わせて公開する。長期的には、ブラウザーゲームエンジン上で作り直す予定。",
       "currentBlocker": null,
       "milestones": {
         "finish-website-experience": {
@@ -132,8 +122,8 @@
         "refine-current-gameplay": {
           "title": "現在のゲームプレイを改善する"
         },
-        "understand-code-before-publishing": {
-          "title": "公開前にコードを理解する",
+        "understand-code": {
+          "title": "コードを理解する",
           "description": "このステップをTypeScriptの学習に活用する予定です。"
         },
         "rebuild-on-game-engine": {
@@ -142,8 +132,8 @@
         }
       },
       "updates": {
-        "paused-before-publishing": {
-          "text": "現在は一時停止しています。ウェブサイトは完成間近ですが、公開する前にコードを十分に理解したいと考えており、TypeScriptの学習にも活用する予定です。"
+        "paused-for-now": {
+          "text": "現在は一時停止しています。ウェブサイトは完成間近で、友人の準備ができ次第公開します。コードは引き続き十分に理解したいと考えており、TypeScriptの学習にも活用する予定です。"
         },
         "website-final-additions": {
           "text": "ウェブサイトは完成間近です。残りの作業は、友人の家の追加、出現位置の修正、現在のゲームプレイの改善です。"
@@ -156,7 +146,7 @@
       "summary": "TypeScriptでGBA風のゲームを作れる、シンプルなブラウザーゲームエンジン。GBA風の個人ウェブサイトは、このエンジンの上に構築する予定です。NPCの行動、キャラクターのクラス、ローカルセーブ付きのオフラインプレイも計画しています。",
       "currentFocus": "一時停止中。NPCロジックの最初のバージョンの設計を始めたところでした。",
       "nextStep": "全体の実装方針を決める前に、NPCロジックの設計を単独で進める。",
-      "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。",
+      "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。エンジンは長期的なプロジェクトで、修士課程を修了してから取り組む予定です。",
       "milestones": {
         "design-npc-logic-v1": {
           "title": "NPCロジックv1を設計する",

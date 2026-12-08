@@ -164,7 +164,7 @@ class JournalTests(unittest.TestCase):
         for url in ("javascript:alert(1)", "http://example.com", "//example.com", "https:///missing", "https://user:password@example.com", "https://example.com\\@evil.test", "https://example.com:bad", "https://example.com/\nscript"):
             with self.subTest(url=url):
                 data = deepcopy(self.data)
-                data["projects"][0]["links"][0]["url"] = url
+                next(project for project in data["projects"] if project["links"])["links"][0]["url"] = url
                 with self.assertRaises(ValueError):
                     journal.validate_projects(data)
         data = deepcopy(self.data)
@@ -201,7 +201,7 @@ class JournalTests(unittest.TestCase):
             lambda locales: locales["ja"]["projects"]["gba-website"].update(currentBlocker="Invented blocker"),
             lambda locales: locales["ja"]["projects"]["anime-mcp"]["milestones"].pop("select-embedding-models"),
             lambda locales: locales["ja"]["projects"]["anime-mcp"]["updates"].pop("current-research-focus"),
-            lambda locales: locales["ja"]["projects"]["anime-mcp"]["linkLabels"].clear(),
+            lambda locales: locales["ja"]["projects"]["ddnet"]["linkLabels"].clear(),
             lambda locales: locales["en"]["projects"]["anime-mcp"].update(summary="Divergent English text"),
             lambda locales: locales["ja"]["photos"].clear(),
             lambda locales: locales["ja"].update(locale="en"),

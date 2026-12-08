@@ -8,7 +8,7 @@
       "featured": false,
       "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality. The ingestion MVP is built, and progress is now slow and occasional.",
       "currentFocus": "Making small, occasional progress while I focus on C++ and system design.",
-      "nextStep": "When I pick it back up: select embedding models and run hybrid-fusion experiments.",
+      "nextStep": "When I pick it back up: select embedding models.",
       "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
       "relatedProjectIds": [],
       "milestones": [
@@ -29,18 +29,6 @@
           "title": "Select embedding models",
           "status": "planned",
           "description": "Model names and the final comparison set are pending."
-        },
-        {
-          "id": "run-hybrid-fusion-experiments",
-          "title": "Run hybrid-fusion experiments",
-          "status": "planned",
-          "description": "Evaluate retrieval performance and investigate where bottlenecks appear."
-        },
-        {
-          "id": "interpret-experiment-results",
-          "title": "Compare findings with published research",
-          "status": "planned",
-          "description": "Examine whether the findings extend to anime retrieval and document differences supported by the experiments. Results are not yet available."
         }
       ],
       "updates": [
@@ -48,24 +36,19 @@
           "id": "current-research-focus",
           "date": null,
           "isNew": true,
-          "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and the embedding-model comparison and hybrid-fusion experiments come next."
+          "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and selecting embedding models comes next."
         }
       ],
-      "links": [
-        {
-          "label": "Research reference: An Analysis of Fusion Functions for Hybrid Retrieval",
-          "url": "https://arxiv.org/abs/2210.11934"
-        }
-      ]
+      "links": []
     },
     {
       "id": "gba-website",
       "title": "GBA-style personal website",
       "status": "paused",
       "featured": false,
-      "summary": "A nearly finished personal website with a Game Boy Advance-style experience and A/B controls, running in the browser.",
-      "currentFocus": "Paused. Before I publish it, I want to fully understand the code.",
-      "nextStep": "Work through the code to learn TypeScript, then finish the remaining additions.",
+      "summary": "A nearly finished GBA-style personal website I built for a friend, with A/B controls, running in the browser.",
+      "currentFocus": "Paused. It goes live whenever my friend is ready.",
+      "nextStep": "Launch it when my friend wants it. Longer term, I'll rebuild it on my browser game engine.",
       "currentBlocker": null,
       "relatedProjectIds": ["browser-game"],
       "milestones": [
@@ -92,8 +75,8 @@
           "status": "planned"
         },
         {
-          "id": "understand-code-before-publishing",
-          "title": "Understand the code before publishing",
+          "id": "understand-code",
+          "title": "Understand the code",
           "status": "planned",
           "description": "I plan to use this step to learn TypeScript."
         },
@@ -106,9 +89,9 @@
       ],
       "updates": [
         {
-          "id": "paused-before-publishing",
+          "id": "paused-for-now",
           "date": null,
-          "text": "Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript."
+          "text": "Paused for now. The website is nearly finished and goes live whenever my friend is ready. I still want to understand the code fully, and I plan to use it to learn TypeScript."
         },
         {
           "id": "website-final-additions",
@@ -126,7 +109,7 @@
       "summary": "A simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it. Plans include NPC behavior, character classes, and offline play with local saves.",
       "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
       "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
-      "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
+      "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design. The engine is a long-term project that I plan to work on after finishing my master's degree.",
       "relatedProjectIds": ["gba-website"],
       "milestones": [
         {

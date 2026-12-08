@@ -205,16 +205,6 @@
 								<div class="detail-card-heading"><span class="case-document icon solid fa-file-code" aria-hidden="true"></span><div><p class="status-label">Paused</p><h3>Anime MCP</h3></div></div>
 								<div class="detail-card-body">
 									<p>I’m building a retrieval system for anime-character information, exposed through an MCP server. I’ve built the ingestion MVP: a preprocessing pipeline that turns 30,965 character records into 40,494 embeddable passages, and a chunking evaluation in which a 1,500-character baseline kept 94.20% of character biographies and 99.25% of series synopses whole. Progress is slow and occasional while I focus on C++ and system design.</p>
-									<details class="project-research">
-										<summary>Research questions &amp; reading</summary>
-										<p>How should lexical and semantic scores be combined when their score distributions differ? When I pick the project back up, I plan to study score normalization and hybrid fusion, with relevance calibration and query-adaptive weighting as follow-up questions.</p>
-										<ul>
-											<li><a href="https://arxiv.org/abs/2210.11934" target="_blank" rel="noopener noreferrer">An Analysis of Fusion Functions for Hybrid Retrieval</a></li>
-											<li><a href="https://dl.acm.org/doi/10.1145/1835449.1835491" target="_blank" rel="noopener noreferrer">Score distribution models: assumptions, intuition, and robustness to score manipulation</a></li>
-											<li><a href="https://arxiv.org/abs/2112.10327" target="_blank" rel="noopener noreferrer">Classifier Calibration: A survey on how to assess and improve predicted class probabilities</a></li>
-											<li><a href="https://arxiv.org/abs/2302.09947" target="_blank" rel="noopener noreferrer">Query Performance Prediction for Neural IR: Are We There Yet?</a></li>
-										</ul>
-									</details>
 								</div>
 							</div>
 						</section>
@@ -686,14 +676,14 @@
 						              <p class="journal-summary-text"><span data-journal-project="anime-mcp" data-journal-excerpt="summary">An anime-character search MCP server; the ingestion MVP is built.</span></p>
 						              <dl class="journal-focus">
 						                <div><dt><span data-journal-text="currentFocus">Current focus</span></dt><dd><span data-journal-project="anime-mcp" data-journal-excerpt="currentFocus">Small, occasional progress while I focus on C++ and system design.</span></dd></div>
-						                <div><dt><span data-journal-text="nextStep">Next step</span></dt><dd><span data-journal-project="anime-mcp" data-journal-excerpt="nextStep">Select embedding models and run hybrid-fusion experiments.</span></dd></div>
+						                <div><dt><span data-journal-text="nextStep">Next step</span></dt><dd><span data-journal-project="anime-mcp" data-journal-excerpt="nextStep">Select embedding models.</span></dd></div>
 						              </dl>
 						              <details class="journal-full-description">
 						                <summary><span data-journal-text="showDetails">Show project details</span></summary>
 						                <p><span data-journal-project="anime-mcp" data-journal-field="summary">Building an MCP server for anime-character search, with a focus on retrieval quality. The ingestion MVP is built, and progress is now slow and occasional.</span></p>
 						                <dl class="journal-focus">
 						                  <div><dt><span data-journal-text="currentFocus">Current focus</span></dt><dd><span data-journal-project="anime-mcp" data-journal-field="currentFocus">Making small, occasional progress while I focus on C++ and system design.</span></dd></div>
-						                  <div><dt><span data-journal-text="nextStep">Next step</span></dt><dd><span data-journal-project="anime-mcp" data-journal-field="nextStep">When I pick it back up: select embedding models and run hybrid-fusion experiments.</span></dd></div>
+						                  <div><dt><span data-journal-text="nextStep">Next step</span></dt><dd><span data-journal-project="anime-mcp" data-journal-field="nextStep">When I pick it back up: select embedding models.</span></dd></div>
 						                </dl>
 						              </details>
 						            </div>
@@ -705,7 +695,7 @@
 						                <li id="project-journal-anime-mcp-update-current-research-focus">
 						                  <details class="journal-update">
 						                    <summary><span class="journal-new" lang="en">NEW</span> <span data-journal-project="anime-mcp" data-journal-excerpt="update" data-journal-update="current-research-focus">Development has slowed; ingestion and chunking evaluation are done.</span></summary>
-						                    <p><span data-journal-project="anime-mcp" data-journal-field="text" data-journal-update="current-research-focus">Development has slowed while I focus on C++ and system design; I&#x27;ll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and the embedding-model comparison and hybrid-fusion experiments come next.</span></p>
+						                    <p><span data-journal-project="anime-mcp" data-journal-field="text" data-journal-update="current-research-focus">Development has slowed while I focus on C++ and system design; I&#x27;ll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and selecting embedding models comes next.</span></p>
 						                  </details>
 						                </li>
 						              </ol>
@@ -720,8 +710,6 @@
 						                  <tr id="project-journal-anime-mcp-milestone-build-ingestion-mvp"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="anime-mcp" data-journal-field="title" data-journal-milestone="build-ingestion-mvp">Build the ingestion MVP and evaluate chunking</span></summary><p><span data-journal-project="anime-mcp" data-journal-field="description" data-journal-milestone="build-ingestion-mvp">Preprocessed 30,965 character records into 40,494 embeddable passages and compared 1,000-, 1,500-, and 2,000-character chunks. The 1,500-character baseline kept 94.20% of character biographies and 99.25% of series synopses whole.</span></p></details></th><td><span class="journal-status" data-journal-status="completed">Completed</span></td></tr>
 						                  <tr id="project-journal-anime-mcp-milestone-evaluation-and-lexical-foundation"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="anime-mcp" data-journal-field="title" data-journal-milestone="evaluation-and-lexical-foundation">Develop the evaluation and lexical-retrieval foundation</span></summary><p><span data-journal-project="anime-mcp" data-journal-field="description" data-journal-milestone="evaluation-and-lexical-foundation">Build the evaluation setup and lexical-retrieval baseline for comparing retrieval approaches.</span></p></details></th><td><span class="journal-status" data-journal-status="paused">Paused</span></td></tr>
 						                  <tr id="project-journal-anime-mcp-milestone-select-embedding-models"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="anime-mcp" data-journal-field="title" data-journal-milestone="select-embedding-models">Select embedding models</span></summary><p><span data-journal-project="anime-mcp" data-journal-field="description" data-journal-milestone="select-embedding-models">Model names and the final comparison set are pending.</span></p></details></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
-						                  <tr id="project-journal-anime-mcp-milestone-run-hybrid-fusion-experiments"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="anime-mcp" data-journal-field="title" data-journal-milestone="run-hybrid-fusion-experiments">Run hybrid-fusion experiments</span></summary><p><span data-journal-project="anime-mcp" data-journal-field="description" data-journal-milestone="run-hybrid-fusion-experiments">Evaluate retrieval performance and investigate where bottlenecks appear.</span></p></details></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
-						                  <tr id="project-journal-anime-mcp-milestone-interpret-experiment-results"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="anime-mcp" data-journal-field="title" data-journal-milestone="interpret-experiment-results">Compare findings with published research</span></summary><p><span data-journal-project="anime-mcp" data-journal-field="description" data-journal-milestone="interpret-experiment-results">Examine whether the findings extend to anime retrieval and document differences supported by the experiments. Results are not yet available.</span></p></details></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
 						                </tbody>
 						              </table>
 						            </div>
@@ -735,9 +723,7 @@
 						          <section class="journal-links journal-panel" aria-labelledby="project-journal-anime-mcp-links-title">
 						            <h3 class="journal-panel-title" id="project-journal-anime-mcp-links-title"><span data-journal-text="links">Links</span></h3>
 						            <div class="journal-panel-body">
-						              <ul>
-						                <li><a href="https://arxiv.org/abs/2210.11934" target="_blank" rel="noopener noreferrer" data-journal-project="anime-mcp" data-journal-link="https://arxiv.org/abs/2210.11934">Research reference: An Analysis of Fusion Functions for Hybrid Retrieval</a></li>
-						              </ul>
+						              <p><span data-journal-text="noLinks">No links added yet.</span></p>
 						            </div>
 						          </section>
 
@@ -752,17 +738,17 @@
 						              <span class="journal-status" data-journal-status="paused">Paused</span>
 						            </div>
 						            <div class="journal-panel-body">
-						              <p class="journal-summary-text"><span data-journal-project="gba-website" data-journal-excerpt="summary">A nearly finished GBA-style browser website with A/B controls.</span></p>
+						              <p class="journal-summary-text"><span data-journal-project="gba-website" data-journal-excerpt="summary">A nearly finished GBA-style website I built for a friend.</span></p>
 						              <dl class="journal-focus">
-						                <div><dt><span data-journal-text="currentFocus">Current focus</span></dt><dd><span data-journal-project="gba-website" data-journal-excerpt="currentFocus">Paused until I fully understand the code.</span></dd></div>
-						                <div><dt><span data-journal-text="nextStep">Next step</span></dt><dd><span data-journal-project="gba-website" data-journal-excerpt="nextStep">Learn TypeScript by working through the code.</span></dd></div>
+						                <div><dt><span data-journal-text="currentFocus">Current focus</span></dt><dd><span data-journal-project="gba-website" data-journal-excerpt="currentFocus">Paused; it goes live when my friend is ready.</span></dd></div>
+						                <div><dt><span data-journal-text="nextStep">Next step</span></dt><dd><span data-journal-project="gba-website" data-journal-excerpt="nextStep">Launch when my friend wants it; later, rebuild it on the engine.</span></dd></div>
 						              </dl>
 						              <details class="journal-full-description">
 						                <summary><span data-journal-text="showDetails">Show project details</span></summary>
-						                <p><span data-journal-project="gba-website" data-journal-field="summary">A nearly finished personal website with a Game Boy Advance-style experience and A/B controls, running in the browser.</span></p>
+						                <p><span data-journal-project="gba-website" data-journal-field="summary">A nearly finished GBA-style personal website I built for a friend, with A/B controls, running in the browser.</span></p>
 						                <dl class="journal-focus">
-						                  <div><dt><span data-journal-text="currentFocus">Current focus</span></dt><dd><span data-journal-project="gba-website" data-journal-field="currentFocus">Paused. Before I publish it, I want to fully understand the code.</span></dd></div>
-						                  <div><dt><span data-journal-text="nextStep">Next step</span></dt><dd><span data-journal-project="gba-website" data-journal-field="nextStep">Work through the code to learn TypeScript, then finish the remaining additions.</span></dd></div>
+						                  <div><dt><span data-journal-text="currentFocus">Current focus</span></dt><dd><span data-journal-project="gba-website" data-journal-field="currentFocus">Paused. It goes live whenever my friend is ready.</span></dd></div>
+						                  <div><dt><span data-journal-text="nextStep">Next step</span></dt><dd><span data-journal-project="gba-website" data-journal-field="nextStep">Launch it when my friend wants it. Longer term, I&#x27;ll rebuild it on my browser game engine.</span></dd></div>
 						                </dl>
 						              </details>
 						            </div>
@@ -771,10 +757,10 @@
 						            <h4 class="journal-panel-title" id="project-journal-gba-website-updates-title"><span data-journal-text="updates">Updates</span></h4>
 						            <div class="journal-panel-body">
 						              <ol class="journal-update-list">
-						                <li id="project-journal-gba-website-update-paused-before-publishing">
+						                <li id="project-journal-gba-website-update-paused-for-now">
 						                  <details class="journal-update">
-						                    <summary><span data-journal-project="gba-website" data-journal-excerpt="update" data-journal-update="paused-before-publishing">Paused: understanding the code before publishing.</span></summary>
-						                    <p><span data-journal-project="gba-website" data-journal-field="text" data-journal-update="paused-before-publishing">Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript.</span></p>
+						                    <summary><span data-journal-project="gba-website" data-journal-excerpt="update" data-journal-update="paused-for-now">Paused; launch timing is up to my friend.</span></summary>
+						                    <p><span data-journal-project="gba-website" data-journal-field="text" data-journal-update="paused-for-now">Paused for now. The website is nearly finished and goes live whenever my friend is ready. I still want to understand the code fully, and I plan to use it to learn TypeScript.</span></p>
 						                  </details>
 						                </li>
 						                <li id="project-journal-gba-website-update-website-final-additions">
@@ -796,7 +782,7 @@
 						                  <tr id="project-journal-gba-website-milestone-add-friends-houses"><th scope="row"><span data-journal-project="gba-website" data-journal-field="title" data-journal-milestone="add-friends-houses">Add friends&#x27; houses</span></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
 						                  <tr id="project-journal-gba-website-milestone-fix-spawn-locations"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="gba-website" data-journal-field="title" data-journal-milestone="fix-spawn-locations">Correct character spawn locations</span></summary><p><span data-journal-project="gba-website" data-journal-field="description" data-journal-milestone="fix-spawn-locations">Ensure characters do not appear at the wrong location.</span></p></details></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
 						                  <tr id="project-journal-gba-website-milestone-refine-current-gameplay"><th scope="row"><span data-journal-project="gba-website" data-journal-field="title" data-journal-milestone="refine-current-gameplay">Improve the existing gameplay</span></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
-						                  <tr id="project-journal-gba-website-milestone-understand-code-before-publishing"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="gba-website" data-journal-field="title" data-journal-milestone="understand-code-before-publishing">Understand the code before publishing</span></summary><p><span data-journal-project="gba-website" data-journal-field="description" data-journal-milestone="understand-code-before-publishing">I plan to use this step to learn TypeScript.</span></p></details></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
+						                  <tr id="project-journal-gba-website-milestone-understand-code"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="gba-website" data-journal-field="title" data-journal-milestone="understand-code">Understand the code</span></summary><p><span data-journal-project="gba-website" data-journal-field="description" data-journal-milestone="understand-code">I plan to use this step to learn TypeScript.</span></p></details></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
 						                  <tr id="project-journal-gba-website-milestone-rebuild-on-game-engine"><th scope="row"><details class="journal-milestone"><summary><span data-journal-project="gba-website" data-journal-field="title" data-journal-milestone="rebuild-on-game-engine">Rebuild the website on the browser game engine</span></summary><p><span data-journal-project="gba-website" data-journal-field="description" data-journal-milestone="rebuild-on-game-engine">Move the website onto the engine once the engine is ready.</span></p></details></th><td><span class="journal-status" data-journal-status="planned">Planned</span></td></tr>
 						                </tbody>
 						              </table>
@@ -890,7 +876,7 @@
 						        <aside class="journal-support">
 						          <section class="journal-blocker journal-panel" aria-labelledby="project-journal-browser-game-blocker-title">
 						            <h3 class="journal-panel-title" id="project-journal-browser-game-blocker-title"><span data-journal-text="currentBlocker">Current blocker</span></h3>
-						            <div class="journal-panel-body"><p><span data-journal-project="browser-game" data-journal-field="currentBlocker">Most of my time now goes to MCP work at my job and to C++ and system design.</span></p></div>
+						            <div class="journal-panel-body"><p><span data-journal-project="browser-game" data-journal-field="currentBlocker">Most of my time now goes to MCP work at my job and to C++ and system design. The engine is a long-term project that I plan to work on after finishing my master&#x27;s degree.</span></p></div>
 						          </section>
 						          <section class="journal-links journal-panel" aria-labelledby="project-journal-browser-game-links-title">
 						            <h3 class="journal-panel-title" id="project-journal-browser-game-links-title"><span data-journal-text="links">Links</span></h3>

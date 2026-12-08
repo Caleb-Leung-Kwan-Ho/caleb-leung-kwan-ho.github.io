@@ -635,34 +635,6 @@
 	font-size: 19px;
 }
 
-.project-research {
-	margin-top: 20px;
-	padding-top: 12px;
-	border-top: 1px solid #b4c8e4;
-	overflow-wrap: anywhere;
-}
-
-.project-research summary {
-	cursor: pointer;
-	font-weight: 700;
-	line-height: 1.5;
-	padding: 8px 0;
-	overflow-wrap: anywhere;
-}
-
-.project-research p,
-.project-research ul {
-	margin-top: 12px;
-}
-
-.project-research a {
-	text-decoration: underline;
-}
-
-.project-research li + li {
-	margin-top: 8px;
-}
-
 .status-label {
 	margin: 0 0 5px;
 	color: #0b55bd;

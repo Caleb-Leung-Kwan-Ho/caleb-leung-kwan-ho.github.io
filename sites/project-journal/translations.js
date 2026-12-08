@@ -80,7 +80,7 @@ export const JOURNAL_LOCALES = {
         "title": "Anime MCP",
         "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality. The ingestion MVP is built, and progress is now slow and occasional.",
         "currentFocus": "Making small, occasional progress while I focus on C++ and system design.",
-        "nextStep": "When I pick it back up: select embedding models and run hybrid-fusion experiments.",
+        "nextStep": "When I pick it back up: select embedding models.",
         "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
         "milestones": {
           "build-ingestion-mvp": {
@@ -94,30 +94,20 @@ export const JOURNAL_LOCALES = {
           "select-embedding-models": {
             "title": "Select embedding models",
             "description": "Model names and the final comparison set are pending."
-          },
-          "run-hybrid-fusion-experiments": {
-            "title": "Run hybrid-fusion experiments",
-            "description": "Evaluate retrieval performance and investigate where bottlenecks appear."
-          },
-          "interpret-experiment-results": {
-            "title": "Compare findings with published research",
-            "description": "Examine whether the findings extend to anime retrieval and document differences supported by the experiments. Results are not yet available."
           }
         },
         "updates": {
           "current-research-focus": {
-            "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and the embedding-model comparison and hybrid-fusion experiments come next."
+            "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and selecting embedding models comes next."
           }
         },
-        "linkLabels": {
-          "https://arxiv.org/abs/2210.11934": "Research reference: An Analysis of Fusion Functions for Hybrid Retrieval"
-        }
+        "linkLabels": {}
       },
       "gba-website": {
         "title": "GBA-style personal website",
-        "summary": "A nearly finished personal website with a Game Boy Advance-style experience and A/B controls, running in the browser.",
-        "currentFocus": "Paused. Before I publish it, I want to fully understand the code.",
-        "nextStep": "Work through the code to learn TypeScript, then finish the remaining additions.",
+        "summary": "A nearly finished GBA-style personal website I built for a friend, with A/B controls, running in the browser.",
+        "currentFocus": "Paused. It goes live whenever my friend is ready.",
+        "nextStep": "Launch it when my friend wants it. Longer term, I'll rebuild it on my browser game engine.",
         "currentBlocker": null,
         "milestones": {
           "finish-website-experience": {
@@ -134,8 +124,8 @@ export const JOURNAL_LOCALES = {
           "refine-current-gameplay": {
             "title": "Improve the existing gameplay"
           },
-          "understand-code-before-publishing": {
-            "title": "Understand the code before publishing",
+          "understand-code": {
+            "title": "Understand the code",
             "description": "I plan to use this step to learn TypeScript."
           },
           "rebuild-on-game-engine": {
@@ -144,8 +134,8 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
-          "paused-before-publishing": {
-            "text": "Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript."
+          "paused-for-now": {
+            "text": "Paused for now. The website is nearly finished and goes live whenever my friend is ready. I still want to understand the code fully, and I plan to use it to learn TypeScript."
           },
           "website-final-additions": {
             "text": "The website is nearly finished. Remaining work includes friends' houses, spawn-location fixes, and improvements to the current gameplay."
@@ -158,7 +148,7 @@ export const JOURNAL_LOCALES = {
         "summary": "A simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it. Plans include NPC behavior, character classes, and offline play with local saves.",
         "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
         "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
-        "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
+        "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design. The engine is a long-term project that I plan to work on after finishing my master's degree.",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "Design NPC logic v1",
@@ -319,7 +309,7 @@ export const JOURNAL_LOCALES = {
         "title": "Anime MCP",
         "summary": "アニメキャラクターを検索するMCPサーバー。検索品質の向上に取り組んでいます。データ取り込みのMVPは完成しており、現在は少しずつ進めています。",
         "currentFocus": "C++とシステム設計に重点を置きながら、時々少しずつ進める。",
-        "nextStep": "再開したら、埋め込みモデルを選定してスコア融合実験を行う。",
+        "nextStep": "再開したら、埋め込みモデルを選定する。",
         "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。",
         "milestones": {
           "build-ingestion-mvp": {
@@ -333,30 +323,20 @@ export const JOURNAL_LOCALES = {
           "select-embedding-models": {
             "title": "埋め込みモデルを選定する",
             "description": "モデル名と最終的な比較対象は未定です。"
-          },
-          "run-hybrid-fusion-experiments": {
-            "title": "ハイブリッド検索のスコア融合実験を行う",
-            "description": "検索性能を評価し、どこにボトルネックがあるかを調べる。"
-          },
-          "interpret-experiment-results": {
-            "title": "実験結果を既存研究と比較する",
-            "description": "既存研究の知見がアニメ検索にも当てはまるかを検討し、実験で確認できた違いを記録する。結果はまだ出ていません。"
           }
         },
         "updates": {
           "current-research-focus": {
-            "text": "C++とシステム設計に重点を置いているため、開発のペースを落としています。今後も時々少しずつ進めます。データ取り込みのMVPとチャンク分割の評価は完了しており、次は埋め込みモデルの比較とスコア融合実験です。"
+            "text": "C++とシステム設計に重点を置いているため、開発のペースを落としています。今後も時々少しずつ進めます。データ取り込みのMVPとチャンク分割の評価は完了しており、次は埋め込みモデルの選定です。"
           }
         },
-        "linkLabels": {
-          "https://arxiv.org/abs/2210.11934": "参考論文：An Analysis of Fusion Functions for Hybrid Retrieval"
-        }
+        "linkLabels": {}
       },
       "gba-website": {
         "title": "GBA風の個人ウェブサイト",
-        "summary": "ブラウザーで動作する、ゲームボーイアドバンス風の個人ウェブサイト。A/Bボタンで操作でき、完成間近です。",
-        "currentFocus": "一時停止中。公開する前に、コードを十分に理解したいと考えています。",
-        "nextStep": "コードを読み込んでTypeScriptを学び、その後で残りの追加作業を仕上げる。",
+        "summary": "友人のために作った、完成間近のGBA風個人ウェブサイト。ブラウザーで動作し、A/Bボタンで操作できます。",
+        "currentFocus": "一時停止中。友人の準備ができ次第、公開します。",
+        "nextStep": "友人の希望に合わせて公開する。長期的には、ブラウザーゲームエンジン上で作り直す予定。",
         "currentBlocker": null,
         "milestones": {
           "finish-website-experience": {
@@ -373,8 +353,8 @@ export const JOURNAL_LOCALES = {
           "refine-current-gameplay": {
             "title": "現在のゲームプレイを改善する"
           },
-          "understand-code-before-publishing": {
-            "title": "公開前にコードを理解する",
+          "understand-code": {
+            "title": "コードを理解する",
             "description": "このステップをTypeScriptの学習に活用する予定です。"
           },
           "rebuild-on-game-engine": {
@@ -383,8 +363,8 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
-          "paused-before-publishing": {
-            "text": "現在は一時停止しています。ウェブサイトは完成間近ですが、公開する前にコードを十分に理解したいと考えており、TypeScriptの学習にも活用する予定です。"
+          "paused-for-now": {
+            "text": "現在は一時停止しています。ウェブサイトは完成間近で、友人の準備ができ次第公開します。コードは引き続き十分に理解したいと考えており、TypeScriptの学習にも活用する予定です。"
           },
           "website-final-additions": {
             "text": "ウェブサイトは完成間近です。残りの作業は、友人の家の追加、出現位置の修正、現在のゲームプレイの改善です。"
@@ -397,7 +377,7 @@ export const JOURNAL_LOCALES = {
         "summary": "TypeScriptでGBA風のゲームを作れる、シンプルなブラウザーゲームエンジン。GBA風の個人ウェブサイトは、このエンジンの上に構築する予定です。NPCの行動、キャラクターのクラス、ローカルセーブ付きのオフラインプレイも計画しています。",
         "currentFocus": "一時停止中。NPCロジックの最初のバージョンの設計を始めたところでした。",
         "nextStep": "全体の実装方針を決める前に、NPCロジックの設計を単独で進める。",
-        "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。",
+        "currentBlocker": "現在は、仕事でのMCP開発と、C++およびシステム設計に多くの時間を充てています。エンジンは長期的なプロジェクトで、修士課程を修了してから取り組む予定です。",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "NPCロジックv1を設計する",
@@ -558,7 +538,7 @@ export const JOURNAL_LOCALES = {
         "title": "Anime MCP",
         "summary": "搜尋動畫角色的MCP伺服器，重點是改善檢索質素。資料匯入的MVP已經完成，目前進度較慢，會不時作出小量進展。",
         "currentFocus": "在專注C++及系統設計的同時，不時作出小量進展。",
-        "nextStep": "恢復開發後，選擇嵌入模型並進行混合檢索評分融合實驗。",
+        "nextStep": "恢復開發後，選擇嵌入模型。",
         "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。",
         "milestones": {
           "build-ingestion-mvp": {
@@ -572,30 +552,20 @@ export const JOURNAL_LOCALES = {
           "select-embedding-models": {
             "title": "選擇嵌入模型",
             "description": "模型名稱及最終比較名單尚未確定。"
-          },
-          "run-hybrid-fusion-experiments": {
-            "title": "進行混合檢索評分融合實驗",
-            "description": "評估檢索表現，並找出瓶頸出現的位置。"
-          },
-          "interpret-experiment-results": {
-            "title": "將實驗結果與已發表研究比較",
-            "description": "研究既有發現是否同樣適用於動畫檢索，並記錄有實驗支持的差異。目前尚未有結果。"
           }
         },
         "updates": {
           "current-research-focus": {
-            "text": "由於專注C++及系統設計，開發步伐已放慢，之後會不時作出小量進展。資料匯入MVP及分塊評估已經完成，下一步是比較嵌入模型及進行混合檢索評分融合實驗。"
+            "text": "由於專注C++及系統設計，開發步伐已放慢，之後會不時作出小量進展。資料匯入MVP及分塊評估已經完成，下一步是選擇嵌入模型。"
           }
         },
-        "linkLabels": {
-          "https://arxiv.org/abs/2210.11934": "參考論文：An Analysis of Fusion Functions for Hybrid Retrieval"
-        }
+        "linkLabels": {}
       },
       "gba-website": {
         "title": "GBA風格個人網站",
-        "summary": "一個接近完成、在瀏覽器運行的個人網站，採用Game Boy Advance風格，並提供A/B按鈕操作。",
-        "currentFocus": "已暫停。發佈前，我希望先完全理解程式碼。",
-        "nextStep": "透過研讀程式碼學習TypeScript，然後完成餘下的新增內容。",
+        "summary": "一個為朋友製作、接近完成的GBA風格個人網站，在瀏覽器運行，並提供A/B按鈕操作。",
+        "currentFocus": "已暫停。朋友準備好後便會上線。",
+        "nextStep": "按朋友的意願上線。長遠而言，我會以瀏覽器遊戲引擎重建網站。",
         "currentBlocker": null,
         "milestones": {
           "finish-website-experience": {
@@ -612,8 +582,8 @@ export const JOURNAL_LOCALES = {
           "refine-current-gameplay": {
             "title": "改善現有遊戲體驗"
           },
-          "understand-code-before-publishing": {
-            "title": "發佈前理解程式碼",
+          "understand-code": {
+            "title": "理解程式碼",
             "description": "我計劃藉此學習TypeScript。"
           },
           "rebuild-on-game-engine": {
@@ -622,8 +592,8 @@ export const JOURNAL_LOCALES = {
           }
         },
         "updates": {
-          "paused-before-publishing": {
-            "text": "暫時停止開發。網站已接近完成，但發佈前我希望先完全理解程式碼，並計劃藉此學習TypeScript。"
+          "paused-for-now": {
+            "text": "暫時停止開發。網站已接近完成，朋友準備好後便會上線。我仍希望完全理解程式碼，並計劃藉此學習TypeScript。"
           },
           "website-final-additions": {
             "text": "網站已接近完成。餘下工作包括加入朋友的房屋、修正角色生成位置，以及改善現有遊戲體驗。"
@@ -636,7 +606,7 @@ export const JOURNAL_LOCALES = {
         "summary": "一個簡單的瀏覽器遊戲引擎，讓人以TypeScript製作GBA風格遊戲。我計劃在這個引擎上建構GBA風格個人網站，並計劃加入NPC行為、角色職業，以及支援本機存檔的離線遊玩功能。",
         "currentFocus": "已暫停。暫停前已開始設計第一版NPC邏輯。",
         "nextStep": "先獨立推進NPC邏輯的設計，再決定整體實作方向。",
-        "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。",
+        "currentBlocker": "目前大部分時間投放在工作上的MCP開發，以及C++和系統設計。這個引擎是長期項目，我計劃在完成碩士課程後再投入開發。",
         "milestones": {
           "design-npc-logic-v1": {
             "title": "設計NPC邏輯v1",
@@ -727,7 +697,7 @@ export const JOURNAL_PROJECTS = [
     "featured": false,
     "summary": "Building an MCP server for anime-character search, with a focus on retrieval quality. The ingestion MVP is built, and progress is now slow and occasional.",
     "currentFocus": "Making small, occasional progress while I focus on C++ and system design.",
-    "nextStep": "When I pick it back up: select embedding models and run hybrid-fusion experiments.",
+    "nextStep": "When I pick it back up: select embedding models.",
     "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
     "relatedProjectIds": [],
     "milestones": [
@@ -748,18 +718,6 @@ export const JOURNAL_PROJECTS = [
         "title": "Select embedding models",
         "status": "planned",
         "description": "Model names and the final comparison set are pending."
-      },
-      {
-        "id": "run-hybrid-fusion-experiments",
-        "title": "Run hybrid-fusion experiments",
-        "status": "planned",
-        "description": "Evaluate retrieval performance and investigate where bottlenecks appear."
-      },
-      {
-        "id": "interpret-experiment-results",
-        "title": "Compare findings with published research",
-        "status": "planned",
-        "description": "Examine whether the findings extend to anime retrieval and document differences supported by the experiments. Results are not yet available."
       }
     ],
     "updates": [
@@ -767,24 +725,19 @@ export const JOURNAL_PROJECTS = [
         "id": "current-research-focus",
         "date": null,
         "isNew": true,
-        "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and the embedding-model comparison and hybrid-fusion experiments come next."
+        "text": "Development has slowed while I focus on C++ and system design; I'll make small progress from time to time. The ingestion MVP and chunking evaluation are done, and selecting embedding models comes next."
       }
     ],
-    "links": [
-      {
-        "label": "Research reference: An Analysis of Fusion Functions for Hybrid Retrieval",
-        "url": "https://arxiv.org/abs/2210.11934"
-      }
-    ]
+    "links": []
   },
   {
     "id": "gba-website",
     "title": "GBA-style personal website",
     "status": "paused",
     "featured": false,
-    "summary": "A nearly finished personal website with a Game Boy Advance-style experience and A/B controls, running in the browser.",
-    "currentFocus": "Paused. Before I publish it, I want to fully understand the code.",
-    "nextStep": "Work through the code to learn TypeScript, then finish the remaining additions.",
+    "summary": "A nearly finished GBA-style personal website I built for a friend, with A/B controls, running in the browser.",
+    "currentFocus": "Paused. It goes live whenever my friend is ready.",
+    "nextStep": "Launch it when my friend wants it. Longer term, I'll rebuild it on my browser game engine.",
     "currentBlocker": null,
     "relatedProjectIds": [
       "browser-game"
@@ -813,8 +766,8 @@ export const JOURNAL_PROJECTS = [
         "status": "planned"
       },
       {
-        "id": "understand-code-before-publishing",
-        "title": "Understand the code before publishing",
+        "id": "understand-code",
+        "title": "Understand the code",
         "status": "planned",
         "description": "I plan to use this step to learn TypeScript."
       },
@@ -827,9 +780,9 @@ export const JOURNAL_PROJECTS = [
     ],
     "updates": [
       {
-        "id": "paused-before-publishing",
+        "id": "paused-for-now",
         "date": null,
-        "text": "Paused for now. The website is nearly finished, but I want to fully understand the code before I publish it, and I plan to use it to learn TypeScript."
+        "text": "Paused for now. The website is nearly finished and goes live whenever my friend is ready. I still want to understand the code fully, and I plan to use it to learn TypeScript."
       },
       {
         "id": "website-final-additions",
@@ -847,7 +800,7 @@ export const JOURNAL_PROJECTS = [
     "summary": "A simple browser game engine for creating GBA-style games in TypeScript. I plan to build the GBA-style personal website on top of it. Plans include NPC behavior, character classes, and offline play with local saves.",
     "currentFocus": "Paused. I had started designing the first version of the NPC logic.",
     "nextStep": "Continue developing the NPC logic independently before deciding on the broader implementation approach.",
-    "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design.",
+    "currentBlocker": "Most of my time now goes to MCP work at my job and to C++ and system design. The engine is a long-term project that I plan to work on after finishing my master's degree.",
     "relatedProjectIds": [
       "gba-website"
     ],
@@ -977,17 +930,17 @@ export const JOURNAL_EXCERPTS = {
     "anime-mcp": {
       "summary": "An anime-character search MCP server; the ingestion MVP is built.",
       "currentFocus": "Small, occasional progress while I focus on C++ and system design.",
-      "nextStep": "Select embedding models and run hybrid-fusion experiments.",
+      "nextStep": "Select embedding models.",
       "updates": {
         "current-research-focus": "Development has slowed; ingestion and chunking evaluation are done."
       }
     },
     "gba-website": {
-      "summary": "A nearly finished GBA-style browser website with A/B controls.",
-      "currentFocus": "Paused until I fully understand the code.",
-      "nextStep": "Learn TypeScript by working through the code.",
+      "summary": "A nearly finished GBA-style website I built for a friend.",
+      "currentFocus": "Paused; it goes live when my friend is ready.",
+      "nextStep": "Launch when my friend wants it; later, rebuild it on the engine.",
       "updates": {
-        "paused-before-publishing": "Paused: understanding the code before publishing.",
+        "paused-for-now": "Paused; launch timing is up to my friend.",
         "website-final-additions": "Final additions: friends' houses, spawning fixes, and gameplay."
       }
     },
@@ -1022,17 +975,17 @@ export const JOURNAL_EXCERPTS = {
     "anime-mcp": {
       "summary": "アニメキャラクター検索のMCPサーバー。データ取り込みMVPは完成。",
       "currentFocus": "C++とシステム設計を優先しつつ、時々少しずつ進める。",
-      "nextStep": "埋め込みモデルを選定し、スコア融合実験を行う。",
+      "nextStep": "埋め込みモデルを選定する。",
       "updates": {
         "current-research-focus": "開発ペースを落とし中。取り込みとチャンク評価は完了。"
       }
     },
     "gba-website": {
-      "summary": "A/Bボタンで操作するGBA風の個人ウェブサイト。完成間近です。",
-      "currentFocus": "コードを十分に理解するまで一時停止中。",
-      "nextStep": "コードを読み込んでTypeScriptを学ぶ。",
+      "summary": "友人のために作った、完成間近のGBA風ウェブサイト。",
+      "currentFocus": "一時停止中。公開は友人の準備次第。",
+      "nextStep": "友人の希望に合わせて公開し、後にエンジン上で作り直す。",
       "updates": {
-        "paused-before-publishing": "一時停止中：公開前にコードを理解する。",
+        "paused-for-now": "一時停止中：公開時期は友人次第。",
         "website-final-additions": "完成に向けて、友人の家・出現位置・ゲームプレイを調整。"
       }
     },
@@ -1067,17 +1020,17 @@ export const JOURNAL_EXCERPTS = {
     "anime-mcp": {
       "summary": "搜尋動畫角色的MCP伺服器；資料匯入MVP已完成。",
       "currentFocus": "專注C++及系統設計之餘，不時作出小量進展。",
-      "nextStep": "選擇嵌入模型，並進行評分融合實驗。",
+      "nextStep": "選擇嵌入模型。",
       "updates": {
         "current-research-focus": "開發步伐放慢；資料匯入及分塊評估已完成。"
       }
     },
     "gba-website": {
-      "summary": "接近完成的GBA風格瀏覽器個人網站，提供A/B按鈕操作。",
-      "currentFocus": "暫停中，先完全理解程式碼。",
-      "nextStep": "透過研讀程式碼學習TypeScript。",
+      "summary": "為朋友製作、接近完成的GBA風格網站。",
+      "currentFocus": "已暫停；朋友準備好後便會上線。",
+      "nextStep": "按朋友意願上線，日後以引擎重建。",
       "updates": {
-        "paused-before-publishing": "已暫停：發佈前先理解程式碼。",
+        "paused-for-now": "已暫停；上線時間由朋友決定。",
         "website-final-additions": "最後新增與修正：朋友的房屋、生成位置及遊戲體驗。"
       }
     },
