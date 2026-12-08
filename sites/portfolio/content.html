@@ -84,7 +84,7 @@
 			<div class="pipeline-context"><span class="icon solid fa-database" aria-hidden="true"></span><div><h3>Production work at IntellPro</h3><p>Text extraction · Financial-document chunking · Distributed embeddings</p><small>Contributing to a team pipeline handling approximately 3,000 documents per day across more than 10 integrations.</small></div></div>
 			<div class="folder-grid quick-folders" aria-label="Portfolio folders and documents">
 				<a class="folder-tile" href="#work"><span class="large-folder folder-icon" aria-hidden="true"></span><span><strong>Work</strong><small>Document processing &amp; AI infrastructure</small><small>IntellPro · Production engineering</small></span></a>
-				<a class="folder-tile" href="#projects"><span class="large-folder folder-icon" aria-hidden="true"></span><span><strong>Projects &amp; Research</strong><small>Anime MCP · In development</small></span></a>
+				<a class="folder-tile" href="#projects"><span class="large-folder folder-icon" aria-hidden="true"></span><span><strong>Projects &amp; Research</strong><small>Anime MCP · Paused</small></span></a>
 				<a class="folder-tile" href="#skills"><span class="large-folder folder-icon" aria-hidden="true"></span><span><strong>Skills</strong><small>Backend · Distributed systems · Retrieval</small></span></a>
 				<a class="folder-tile" href="#resume"><img class="folder-document" src="images/resume-pdf.svg" width="56" height="56" alt="" /><span><strong>Resume.pdf</strong><small>View professional experience</small></span></a>
 			</div>
@@ -93,19 +93,9 @@
 		<section id="projects" class="profile-section" aria-labelledby="projects-title" data-section-name="Projects &amp; Research" data-item-count="1">
 			<header class="section-heading"><div><p class="eyebrow">Personal projects</p><h2 id="projects-title">Projects &amp; Research</h2></div></header>
 			<div class="xp-detail-card">
-				<div class="detail-card-heading"><span class="case-document icon solid fa-file-code" aria-hidden="true"></span><div><p class="status-label">In development</p><h3>Anime MCP</h3></div></div>
+				<div class="detail-card-heading"><span class="case-document icon solid fa-file-code" aria-hidden="true"></span><div><p class="status-label">Paused</p><h3>Anime MCP</h3></div></div>
 				<div class="detail-card-body">
-					<p>I’m building a retrieval system for anime-character information, exposed through an MCP server. My current focus is indexing and retrieval, with ranking, hybrid fusion, and context expansion as areas of development and evaluation.</p>
-					<details class="project-research">
-						<summary>Research questions &amp; reading</summary>
-						<p>How should lexical and semantic scores be combined when their score distributions differ? I’m studying score normalization and hybrid fusion, with relevance calibration and query-adaptive weighting as follow-up questions.</p>
-						<ul>
-							<li><a href="https://arxiv.org/abs/2210.11934" target="_blank" rel="noopener noreferrer">An Analysis of Fusion Functions for Hybrid Retrieval</a></li>
-							<li><a href="https://dl.acm.org/doi/10.1145/1835449.1835491" target="_blank" rel="noopener noreferrer">Score distribution models: assumptions, intuition, and robustness to score manipulation</a></li>
-							<li><a href="https://arxiv.org/abs/2112.10327" target="_blank" rel="noopener noreferrer">Classifier Calibration: A survey on how to assess and improve predicted class probabilities</a></li>
-							<li><a href="https://arxiv.org/abs/2302.09947" target="_blank" rel="noopener noreferrer">Query Performance Prediction for Neural IR: Are We There Yet?</a></li>
-						</ul>
-					</details>
+					<p>I’m building a retrieval system for anime-character information, exposed through an MCP server. I’ve built the ingestion MVP: a preprocessing pipeline that turns 30,965 character records into 40,494 embeddable passages, and a chunking evaluation in which a 1,500-character baseline kept 94.20% of character biographies and 99.25% of series synopses whole. Progress is slow and occasional while I focus on C++ and system design.</p>
 				</div>
 			</div>
 		</section>
@@ -124,12 +114,12 @@
 			<div class="skill-groups">
 				<div class="skill-group"><h3>Programming languages</h3><div class="skill-list"><span>Python</span><span>Elixir</span><span>C++</span><span>JavaScript/TypeScript</span><span>SQL</span><span>HTML/CSS</span></div></div>
 				<div class="skill-group"><h3>Frameworks &amp; libraries</h3><div class="skill-list"><span>FastAPI</span><span>SQLAlchemy</span><span>Pydantic</span><span>Oban Pro</span><span>Django</span><span>Next.js</span><span>Pytest</span><span>Pandas</span><span>NumPy</span><span>Poetry</span></div></div>
-				<div class="skill-group"><h3>Infrastructure &amp; tools</h3><div class="skill-list"><span>AWS (ECS, S3, SQS)</span><span>Docker</span><span>Git</span><span>Graphite</span><span>GitHub Actions</span><span>PostgreSQL</span><span>OpenSearch</span><span>DBeaver</span><span>Datadog</span></div></div>
+				<div class="skill-group"><h3>Infrastructure &amp; tools</h3><div class="skill-list"><span>AWS (ECS, S3, SQS)</span><span>Docker</span><span>Git</span><span>Graphite</span><span>GitHub Actions</span><span>PostgreSQL</span><span>Elasticsearch</span><span>DBeaver</span><span>Datadog</span></div></div>
 				<div class="skill-group"><h3>Concepts</h3><div class="skill-list"><span>Distributed Systems</span><span>RESTful API Design</span><span>Microservices</span><span>Functional Programming</span><a href="https://omscs.gatech.edu/isye-6420-bayesian-statistics" target="_blank" rel="noopener noreferrer">Bayesian Statistics</a><a href="https://omscs.gatech.edu/cs-6250-computer-networks" target="_blank" rel="noopener noreferrer">Computer Networks</a><a href="https://omscs.gatech.edu/cs-7641-machine-learning" target="_blank" rel="noopener noreferrer">Machine Learning</a><span>Data Structures &amp; Algorithms</span><span>OOP</span><span>ETL / Data Pipelines</span><span>Agentic AI</span><span>Vector Database</span><span>Event-Driven Architecture</span><span>Web Application Security</span></div></div>
 				<div class="skill-group"><h3>AI &amp; Retrieval</h3><div class="skill-list"><span>Context Engineering</span><span>RAG</span><span>Document Chunking</span><span>Embedding</span><span>Retrieval Evaluation</span><span>Agent Workflows</span><span>Agent Tool Development</span><span>MCP</span></div></div>
 				<div class="skill-group"><h3>Languages</h3><div class="skill-list"><span>English (Fluent)</span><span>Cantonese (Native)</span><span>Mandarin (Professional)</span><span>Japanese (~N5)</span></div></div>
 			</div>
-			<div class="learning-block"><h3>Currently learning</h3><ul><li>AWS and ETL / data pipelines &mdash; going deeper</li><li>System design and distributed systems &mdash; lifelong learning</li><li>Erlang fundamentals and deeper OTP knowledge through Elixir</li><li>Phoenix Framework for production-ready SFTP and backend work</li><li>Deep Learning &mdash; CS 7643 (<a href="https://omscs.gatech.edu/cs-7643-deep-learning" target="_blank" rel="noopener noreferrer">course page</a>)</li><li>Japanese &mdash; working toward N4</li></ul></div>
+			<div class="learning-block"><h3>Currently learning</h3><ul><li>C++ and systems programming &mdash; taking it slow, through <a href="https://github.com/ddnet/ddnet" target="_blank" rel="noopener noreferrer">DDNet</a></li><li>AWS and ETL / data pipelines &mdash; going deeper</li><li>System design and distributed systems &mdash; studying real-world cases</li><li>Erlang fundamentals and deeper OTP knowledge through Elixir</li><li>Phoenix Framework for production-ready SFTP and backend work</li><li>Japanese &mdash; working toward N4</li></ul></div>
 		</section>
 
 		<section id="beyond" class="profile-section" aria-labelledby="beyond-title" data-section-name="About">
@@ -138,6 +128,7 @@
 			<p>At IntellPro, my work includes designing scalable text-extraction and document-transformation services, developing a custom financial-document chunking algorithm and supporting library, and owning the distributed embedding stage—where I built its rate limiting, retries, worker orchestration, concurrency control, dead-letter queue handling, and state-machine-based job coordination. I have also applied agent workflows specifically to metadata extraction.</p>
 			<p>These contributions are part of a broader production document-processing pipeline that I work on alongside the team. The pipeline handles approximately 3,000 documents per day across more than 10 integrations.</p>
 			<p>As a first-generation college graduate, I earned a B.S. in Mathematics with a concentration in Financial Mathematics and a minor in Economics from Baruch College. I am currently pursuing an M.S. in Computer Science from Georgia Tech.</p>
+			<p>Outside work, I’m taking it slow to learn C++ and systems programming, and studying system design cases that help me grow in my career.</p>
 			<h3 class="about-subheading">Beyond Tech</h3>
 			<p>Beyond my technical expertise, I bring valuable soft skills from more than 4 years in luxury and retail and 1 year in dining. I was a top seller in each retail position, working with Giorgio Armani, AllSaints, and The North Face UE in Hong Kong.</p>
 			<p>I also worked on crossover collections involving Mastermind Japan, Sacai, and THE NORTH FACE Japan (Goldwin). These experiences strengthened my customer service, sales, team collaboration, adaptability, problem-solving, and communication skills.</p>

@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 
 LOCALES = ("en", "ja", "zh-HK")
 STATUSES = {"in-progress", "planned", "paused", "completed"}
-MILESTONE_STATUSES = {"in-progress", "planned", "done"}
+MILESTONE_STATUSES = {"in-progress", "planned", "paused", "done"}
 TEXT_FIELDS = ("title", "summary", "currentFocus", "nextStep", "currentBlocker")
 EXCERPT_FIELDS = ("summary", "currentFocus", "nextStep")
 UI_KEYS = set("""siteTitle windowTitle subtitle home projects updates roadmap currentWork

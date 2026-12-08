@@ -1,27 +1,30 @@
 {
   "en": {
     "anime-mcp": {
-      "summary": "Developing an anime-character search MCP server with hybrid retrieval.",
-      "currentFocus": "Find retrieval bottlenecks and choose embedding models.",
-      "nextStep": "Run hybrid-fusion experiments and compare findings with published research.",
+      "summary": "An anime-character search MCP server; the ingestion MVP is built.",
+      "currentFocus": "Small, occasional progress while I focus on C++ and system design.",
+      "nextStep": "Select embedding models.",
       "updates": {
-        "current-research-focus": "Preparing a model comparison; selection and results are pending."
+        "current-research-focus": "Development has slowed; ingestion and chunking evaluation are done."
       }
     },
     "gba-website": {
-      "summary": "A nearly finished GBA-style browser website with A/B controls.",
-      "currentFocus": "Finish houses, spawning fixes, and gameplay refinements.",
-      "nextStep": "Add friends' houses and correct spawn locations.",
+      "summary": "A nearly finished GBA-style website I built for a friend.",
+      "currentFocus": "Paused; it goes live when my friend is ready.",
+      "nextStep": "Launch when my friend wants it; later, rebuild it on the engine.",
       "updates": {
+        "paused-for-now": "Paused; launch timing is up to my friend.",
         "website-final-additions": "Final additions: friends' houses, spawning fixes, and gameplay."
       }
     },
     "browser-game": {
-      "summary": "A browser game growing out of the GBA-style website.",
-      "currentFocus": "Design NPC logic v1; it is not yet a state machine.",
+      "summary": "A simple browser engine for making GBA-style games in TypeScript.",
+      "currentFocus": "Paused; NPC logic v1 design had started.",
       "nextStep": "Develop NPC logic before choosing the broader implementation approach.",
       "updates": {
-        "npc-design-underway": "NPC logic underway; expanded gameplay, classes, offline play, and saves planned."
+        "engine-direction": "Now a game engine; the GBA-style website will build on it.",
+        "development-paused": "Paused while I focus on MCP work, C++, and system design.",
+        "npc-design-underway": "NPC logic started; TypeScript game creation, classes, offline play, and saves planned."
       }
     },
     "gluonagent": {
@@ -31,31 +34,42 @@
       "updates": {
         "project-paused": "Development paused: further research needed."
       }
+    },
+    "ddnet": {
+      "summary": "Working on C++ and systems programming in DDNet.",
+      "currentFocus": "C++ and systems programming in the DDNet codebase.",
+      "nextStep": "Implement the console command for issue #10704 and open a PR.",
+      "updates": {
+        "working-on-assigned-issue": "Forked DDNet and working on an assigned issue."
+      }
     }
   },
   "ja": {
     "anime-mcp": {
-      "summary": "ハイブリッド検索でアニメキャラクターを探すMCPサーバーを開発中。",
-      "currentFocus": "検索のボトルネックを特定し、埋め込みモデルを選定する。",
-      "nextStep": "スコア融合実験を行い、結果を既存研究と比較する。",
+      "summary": "アニメキャラクター検索のMCPサーバー。データ取り込みMVPは完成。",
+      "currentFocus": "C++とシステム設計を優先しつつ、時々少しずつ進める。",
+      "nextStep": "埋め込みモデルを選定する。",
       "updates": {
-        "current-research-focus": "モデル比較を準備中。モデルの選定と結果は未確定。"
+        "current-research-focus": "開発ペースを落とし中。取り込みとチャンク評価は完了。"
       }
     },
     "gba-website": {
-      "summary": "A/Bボタンで操作するGBA風の個人ウェブサイト。完成間近です。",
-      "currentFocus": "家の追加、出現位置の修正、ゲームプレイの改善。",
-      "nextStep": "友人の家を追加し、誤った出現位置を修正する。",
+      "summary": "友人のために作った、完成間近のGBA風ウェブサイト。",
+      "currentFocus": "一時停止中。公開は友人の準備次第。",
+      "nextStep": "友人の希望に合わせて公開し、後にエンジン上で作り直す。",
       "updates": {
+        "paused-for-now": "一時停止中：公開時期は友人次第。",
         "website-final-additions": "完成に向けて、友人の家・出現位置・ゲームプレイを調整。"
       }
     },
     "browser-game": {
-      "summary": "GBA風ウェブサイトを発展させたブラウザーゲーム。",
-      "currentFocus": "NPCロジックv1を設計中。まだステートマシンではありません。",
+      "summary": "TypeScriptでGBA風ゲームを作るブラウザーエンジン。",
+      "currentFocus": "一時停止中。NPCロジックv1の設計は開始済み。",
       "nextStep": "全体の実装方針を決める前に、NPCロジックの設計を進める。",
       "updates": {
-        "npc-design-underway": "NPCロジックを設計中。ゲーム拡張・クラス・オフライン・セーブは計画段階。"
+        "engine-direction": "ゲームエンジンへ方針変更。GBA風サイトはこの上に構築予定。",
+        "development-paused": "MCP開発、C++、システム設計を優先するため一時停止中。",
+        "npc-design-underway": "NPCロジックを設計開始。TypeScriptでのゲーム制作・クラス・オフライン・セーブは計画段階。"
       }
     },
     "gluonagent": {
@@ -65,31 +79,42 @@
       "updates": {
         "project-paused": "追加調査が必要なため、開発を一時停止中。"
       }
+    },
+    "ddnet": {
+      "summary": "DDNetでC++とシステムプログラミングに取り組む。",
+      "currentFocus": "DDNetのコードベースでC++とシステムプログラミング。",
+      "nextStep": "Issue #10704のコマンドを実装し、PRを作成する。",
+      "updates": {
+        "working-on-assigned-issue": "DDNetをフォークし、担当のIssueに取り組み中。"
+      }
     }
   },
   "zh-HK": {
     "anime-mcp": {
-      "summary": "正在開發以混合檢索搜尋動畫角色的MCP伺服器。",
-      "currentFocus": "找出檢索瓶頸，並選擇嵌入模型。",
-      "nextStep": "進行評分融合實驗，並與已發表的研究比較結果。",
+      "summary": "搜尋動畫角色的MCP伺服器；資料匯入MVP已完成。",
+      "currentFocus": "專注C++及系統設計之餘，不時作出小量進展。",
+      "nextStep": "選擇嵌入模型。",
       "updates": {
-        "current-research-focus": "準備模型比較；模型選擇及結果仍未確定。"
+        "current-research-focus": "開發步伐放慢；資料匯入及分塊評估已完成。"
       }
     },
     "gba-website": {
-      "summary": "接近完成的GBA風格瀏覽器個人網站，提供A/B按鈕操作。",
-      "currentFocus": "完成房屋、修正生成位置，並改善遊戲體驗。",
-      "nextStep": "加入朋友的房屋，並修正錯誤的生成位置。",
+      "summary": "為朋友製作、接近完成的GBA風格網站。",
+      "currentFocus": "已暫停；朋友準備好後便會上線。",
+      "nextStep": "按朋友意願上線，日後以引擎重建。",
       "updates": {
+        "paused-for-now": "已暫停；上線時間由朋友決定。",
         "website-final-additions": "最後新增與修正：朋友的房屋、生成位置及遊戲體驗。"
       }
     },
     "browser-game": {
-      "summary": "由GBA風格網站延伸的瀏覽器遊戲。",
-      "currentFocus": "正在設計NPC邏輯v1；目前並非狀態機。",
+      "summary": "以TypeScript製作GBA風格遊戲的簡單瀏覽器引擎。",
+      "currentFocus": "已暫停；NPC邏輯v1已開始設計。",
       "nextStep": "先推進NPC邏輯設計，再決定整體實作方向。",
       "updates": {
-        "npc-design-underway": "NPC邏輯設計中；擴展玩法、職業、離線遊玩及存檔仍屬計劃。"
+        "engine-direction": "改為遊戲引擎；GBA風格網站將建於其上。",
+        "development-paused": "為專注MCP開發、C++及系統設計而暫停。",
+        "npc-design-underway": "NPC邏輯已開始設計；TypeScript遊戲製作、職業、離線遊玩及存檔仍屬計劃。"
       }
     },
     "gluonagent": {
@@ -98,6 +123,14 @@
       "nextStep": "先進行更多研究，再決定如何恢復開發。",
       "updates": {
         "project-paused": "需要進一步研究，開發已暫停。"
+      }
+    },
+    "ddnet": {
+      "summary": "在DDNet進行C++及系統編程工作。",
+      "currentFocus": "在DDNet程式碼庫進行C++及系統編程。",
+      "nextStep": "實作Issue #10704的指令，並提交PR。",
+      "updates": {
+        "working-on-assigned-issue": "已Fork DDNet，正處理指派給我的Issue。"
       }
     }
   }
